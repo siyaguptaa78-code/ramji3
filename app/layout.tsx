@@ -14,7 +14,7 @@ const config = SITE_CONFIGS.ramji3;
 export const metadata: Metadata = {
   metadataBase: new URL('https://ramji247cricket.live'),
   title: {
-    default: "RAMJI247 | Live Cricket Odds, Real-Time Ball-by-Ball Match Updates & In-Play Exchange",
+    default: "RAMJI247 | Live Cricket Odds & In-Play Exchange Guide",
     template: "%s | RAMJI247",
   },
   description: config.description,
@@ -102,9 +102,17 @@ export default function RootLayout({
         'name': config.name,
         'url': config.domain,
         'logo': `${config.domain}/images/logo.png`,
+        'sameAs': [
+          'https://www.ramji247sport.com/',
+          'https://www.ramji247id.com/',
+          'https://ramji247ipl.com/',
+          'https://ramji247online.com/',
+          'https://wa.me/918360750829'
+        ],
         'contactPoint': {
           '@type': 'ContactPoint',
           'telephone': `+91-${config.whatsappNumber}`,
+          'email': 'support@ramji247cricket.live',
           'contactType': 'customer service',
           'availableLanguage': ['English', 'Hindi']
         }
@@ -118,7 +126,7 @@ export default function RootLayout({
         <JsonLd data={jsonLdData} />
       </head>
       <body className="bg-[#060e12] text-neutral-100 flex flex-col min-h-screen antialiased selection:bg-emerald-500 selection:text-black">
-        <LiveTicker badgeText="RAMJI3 IN-PLAY" />
+        <LiveTicker badgeText="RAMJI247 IN-PLAY" />
         <Navbar 
           siteName={config.name} 
           brandNumber={config.brandNumber}

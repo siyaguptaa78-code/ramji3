@@ -12,6 +12,8 @@ export interface BlogPost {
   heroImage: string;
   heroImageAlt?: string;
   heroImageCaption?: string;
+  heroImageWidth?: number;
+  heroImageHeight?: number;
   summary: string;
   tableOfContents: { id: string; label: string }[];
   faqs: { q: string; a: string }[];
@@ -19,6 +21,285 @@ export interface BlogPost {
 }
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
+  {
+    slug: 'sunil-gavaskar-gautam-gambhir-response-december-2-2026',
+    title: "Sunil Gavaskar Chooses Team India's Focus Over a Public Row With Gautam Gambhir",
+    shortTitle: "Gavaskar Responds to Gambhir Remarks",
+    metaTitle: "Gavaskar Responds to Gambhir Remarks, Avoids Further Row | Ramji247 Cricket",
+    metaDescription: "Sunil Gavaskar says he will not add to the noise around Indian cricket for now after Gautam Gambhir's comments about former players and commentators.",
+    category: "Daily Sports Update",
+    readTime: "2 Min Read",
+    publishedDate: "2 December 2026",
+    isoDate: "2026-12-02T00:00:00+05:30",
+    author: "RAMJI247 Cricket Editorial Desk",
+    heroImage: '/images/blog/ramji247cricket-live-02-dec-2026.webp',
+    heroImageAlt: "Illustrative editorial image representing a veteran cricket commentator and India team coach amid a public cricket debate",
+    heroImageCaption: "Illustrative AI-generated image for editorial context; not an actual event photograph.",
+    heroImageWidth: 332,
+    heroImageHeight: 175,
+    summary: "A heated exchange around Indian cricket has taken another turn, with former captain Sunil Gavaskar choosing not to escalate remarks from head coach Gautam Gambhir so the team stays focused.",
+    tableOfContents: [
+      { id: "what-started", label: "What started the disagreement?" },
+      { id: "gavaskar-decision", label: "Gavaskar's decision to wait" },
+      { id: "why-debate-matters", label: "Why the debate matters" },
+      { id: "focus-returns", label: "The focus returns to the field" },
+      { id: "quick-takeaway", label: "The quick takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="what-started">What started the disagreement?</h2>
+      <p>After India's 0-0 Test series draw in New Zealand, head coach Gautam Gambhir hit back at criticism from former players and commentators. The selection of Mohammed Siraj for neither Test had been questioned, and the discussion quickly moved beyond team combinations.</p>
+      <h2 id="gavaskar-decision">Gavaskar's decision to wait</h2>
+      <p>Gavaskar told India Today that he would rather keep his thoughts to himself for now. He said he cares deeply about Indian cricket and does not want to create further turmoil or distract the team. He may speak after the domestic and international season is over.</p>
+      <h2 id="why-debate-matters">Why the debate matters</h2>
+      <p>Criticism is part of elite sport, especially when results fall short of expectations. Coaches have to make difficult decisions, while former players and commentators bring experience and an outside view. The useful debate is the one that stays connected to selection, tactics and performance.</p>
+      <h2 id="focus-returns">The focus returns to the field</h2>
+      <p>India's Test results and the questions around team selection will not disappear simply because the public exchange pauses. The team's upcoming performances will shape the conversation more than any press-conference soundbite.</p>
+      <h2 id="quick-takeaway">The quick takeaway</h2>
+      <p>Gavaskar has not withdrawn his right to an opinion; he has chosen the timing of it. For now, he wants the team's cricket to remain the main story.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>India Today – Gavaskar says he will not distract the team: <a href="https://www.indiatoday.in/sports/story/have-nothing-to-say-now-that-may-distract-indian-team-sunil-gavaskar-on-gambhirs-comments-about-ex-players-3051897-2026-12-02" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indiatoday.in</a></li>
+        <li>Reuters – Gambhir faces criticism after comments on former players: <a href="https://www.reuters.com/sports/cricket/india-coach-gambhir-under-fire-attack-former-players-2026-12-02/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared on 2 December 2026 from cited reporting. Illustrative editorial image used for context.
+      </p>
+    `
+  },
+  {
+    slug: 'india-vs-new-zealand-2nd-test-day-4-kl-rahul-50-2026',
+    title: "India Need 303 Runs on Day 5 After KL Rahul's Fifty Keeps Christchurch Test Alive",
+    shortTitle: "IND vs NZ 2nd Test Day 4: KL Rahul's Fifty",
+    metaTitle: "India Need 303 Runs on Day 5 After KL Rahul's Fifty Keeps Christchurch Test Alive",
+    metaDescription: "India closed Day 4 at 115/1 while chasing 418 against New Zealand in Christchurch. KL Rahul reached 50 and India need 303 more on the final day.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "30 November 2026",
+    isoDate: "2026-11-30T00:00:00+05:30",
+    author: "RAMJI247 Cricket Editorial Desk",
+    heroImage: '/images/blog/ramji247cricket-30-nov-2026.webp',
+    heroImageAlt: "India Test batter playing a defensive shot against New Zealand at Hagley Oval",
+    heroImageCaption: "KL Rahul's unbeaten half-century has kept India's chase alive heading into the final day.",
+    heroImageWidth: 1200,
+    heroImageHeight: 675,
+    summary: "India closed Day 4 of the second Test against New Zealand at 115/1 in pursuit of 418 at Hagley Oval, with KL Rahul unbeaten on 50 and Devdutt Padikkal on 36.",
+    tableOfContents: [
+      { id: "rahul-fighting-chance", label: "Rahul gives India a fighting chance" },
+      { id: "nz-challenging-target", label: "New Zealand set a challenging target" },
+      { id: "final-day-equation", label: "The final-day equation" },
+      { id: "day-4-snapshot", label: "Day 4 score snapshot" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="rahul-fighting-chance">Rahul gives India a fighting chance</h2>
+      <p>India ended Day 4 of the second Test against New Zealand at 115/1, still needing 303 runs to reach a target of 418. KL Rahul was unbeaten on 50, while Devdutt Padikkal had reached 36 not out at stumps.</p>
+      <p>Yashasvi Jaiswal was the only wicket to fall in the innings. Rahul's calm approach gave India a platform, but the size of the remaining chase means the final day will demand a special effort.</p>
+      <h2 id="nz-challenging-target">New Zealand set a challenging target</h2>
+      <p>After making 356 in their first innings, New Zealand declared their second innings at 307/5. Rachin Ravindra scored a century and Daryl Mitchell provided a major contribution as the hosts pushed the target beyond 400.</p>
+      <p>India had earlier been dismissed for 246, leaving New Zealand with a substantial first-innings advantage.</p>
+      <h2 id="final-day-equation">The final-day equation</h2>
+      <p>India need 303 runs with nine wickets in hand. A strong opening partnership would give the visitors belief, but New Zealand only need nine wickets to seal the match.</p>
+      <p>Weather is another factor to watch, with reports indicating rain could affect the final day's play at Hagley Oval.</p>
+      <h2 id="day-4-snapshot">Day 4 score snapshot</h2>
+      <ul>
+        <li><strong>New Zealand:</strong> 356 all out and 307/5 declared.</li>
+        <li><strong>India:</strong> 246 all out and 115/1 at stumps.</li>
+        <li><strong>Target:</strong> 418 runs.</li>
+        <li><strong>India need:</strong> 303 runs.</li>
+        <li><strong>KL Rahul:</strong> 50 not out.</li>
+        <li><strong>Devdutt Padikkal:</strong> 36 not out.</li>
+      </ul>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>India have kept the chase alive, but the task remains demanding. The Rahul-Padikkal partnership will be central to the visitors' hopes when play resumes on Day 5.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Rediff – India vs New Zealand Day 4 updates, 30 November 2026: <a href="https://www.rediff.com/issues/301126hl.html" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">rediff.com</a></li>
+        <li>NDTV Profit – India reach 115/1 at stumps, 30 November 2026: <a href="https://www.ndtvprofit.com/sports/india-vs-nz-2nd-test-devdutt-padikkal-stands-ground-as-nathan-smith-tries-to-sledge-him" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">ndtvprofit.com</a></li>
+        <li>First Despatch – Day 4 match summary: <a href="https://firstdespatch.com/AllNews.aspx?nfor=4&p=1" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">firstdespatch.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared for publication dated 30 November 2026 using reports available on that date.
+      </p>
+    `
+  },
+  {
+    slug: 'india-vs-new-zealand-2nd-test-day-3-jurel-88-akash-deep-concussion',
+    title: "Dhruv Jurel's 88 Keeps India Fighting, but New Zealand Build a 243-Run Lead in Christchurch",
+    shortTitle: "IND vs NZ Day 3: Jurel's 88 & Akash Deep Update",
+    metaTitle: "Dhruv Jurel's 88 Keeps India Fighting, but New Zealand Build a 243-Run Lead in Christchurch",
+    metaDescription: "India were bowled out for 246 despite Dhruv Jurel's 88. New Zealand reached 133/3 at stumps on Day 3, leading by 243, while Akash Deep was ruled out with concussion.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "29 November 2026",
+    isoDate: "2026-11-29T00:00:00+05:30",
+    author: "RAMJI247 Cricket Editorial Desk",
+    heroImage: '/images/blog/ramji247cricket-live-29-nov-2026.webp',
+    heroImageAlt: "Indian Test batter defending a delivery on the cricket pitch at Hagley Oval",
+    heroImageCaption: "Dhruv Jurel's determined 88 helped India reach 246, but New Zealand ended Day 3 with a 243-run overall lead.",
+    heroImageWidth: 506,
+    heroImageHeight: 510,
+    summary: "Dhruv Jurel scored 88 from 170 balls to guide India to 246 on Day 3 at Hagley Oval, but New Zealand reached 133/3 to extend their lead to 243 as Akash Deep was ruled out with concussion.",
+    tableOfContents: [
+      { id: "jurel-fights-back", label: "Jurel fights back after India's collapse" },
+      { id: "nz-extend-advantage", label: "New Zealand extend the advantage" },
+      { id: "akash-deep-concussion", label: "Akash Deep ruled out after concussion" },
+      { id: "day-3-scorecard", label: "Day 3 scorecard" },
+      { id: "what-india-need-day-4", label: "What India need on Day 4" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="jurel-fights-back">Jurel fights back after India's collapse</h2>
+      <p>India showed some resistance on Day 3 of the second Test against New Zealand, but the hosts remain firmly in control at Hagley Oval in Christchurch.</p>
+      <p>India resumed at 116/6 and were eventually bowled out for 246. Dhruv Jurel top-scored with a determined 88 from 170 balls, helping the visitors avoid the follow-on after the lower order had been under pressure.</p>
+      <h2 id="nz-extend-advantage">New Zealand extend the advantage</h2>
+      <p>New Zealand had made 356 in their first innings, giving them a 110-run lead. They then reached 133/3 in 46 overs in their second innings, stretching the overall advantage to 243 runs at stumps.</p>
+      <p>Devon Conway scored 51, while Rachin Ravindra was unbeaten on 46 and Daryl Mitchell on 5. Jasprit Bumrah took two wickets and Washington Sundar claimed one.</p>
+      <h2 id="akash-deep-concussion">Akash Deep ruled out after concussion</h2>
+      <p>India suffered a major setback when Akash Deep was ruled out for the remainder of the Test after being struck on the helmet while batting. He had scored 29 and earlier taken 5/99 in New Zealand's first innings.</p>
+      <p>Prasidh Krishna was named as the concussion substitute. The change is significant because Akash Deep had been India's most successful bowler in the match so far.</p>
+      <h2 id="day-3-scorecard">Day 3 scorecard</h2>
+      <ul>
+        <li><strong>New Zealand:</strong> 356 and 133/3 (46 overs).</li>
+        <li><strong>India:</strong> 246 all out.</li>
+        <li><strong>Lead:</strong> New Zealand lead by 243 runs.</li>
+        <li><strong>Dhruv Jurel:</strong> 88 off 170 balls.</li>
+        <li><strong>Devon Conway:</strong> 51 off 97 balls.</li>
+        <li><strong>Rachin Ravindra:</strong> 46 not out.</li>
+        <li><strong>Jasprit Bumrah:</strong> 2/34 in the second innings.</li>
+      </ul>
+      <h2 id="what-india-need-day-4">What India need on Day 4</h2>
+      <p>India need early wickets to prevent New Zealand from setting an even bigger target. The hosts can afford to build patiently, while the visitors must find a way to keep the fourth-innings chase within reach.</p>
+      <p>Rain is also a factor in the forecast for the final day, adding another layer to the match situation.</p>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>Jurel gave India a fighting chance with the bat, but New Zealand have the stronger position. Akash Deep's absence makes the task harder for India's bowling attack.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ICC official Day 3 report, 29 November 2026: <a href="https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-tighten-grip-on-christchurch-test" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">icc-cricket.com</a></li>
+        <li>Reuters match report: <a href="https://www.reuters.com/sports/cricket/india-206-8-reply-new-zealands-356-lunch-day-three-second-test-2026-11-29/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">reuters.com</a></li>
+        <li>Indian Express scorecard and concussion update: <a href="https://indianexpress.com/article/sports/cricket/akash-deep-concussion-ruled-out-ind-vs-nz-2nd-test-prasidh-krishna-sub-10982930/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared from sources available on 29 November 2026.
+      </p>
+    `
+  },
+  {
+    slug: 'australia-vs-england-3rd-t20i-2026-jamie-overton-five-wickets',
+    title: "Jamie Overton's 5/12 Destroys Australia as England Take 2-1 T20I Series Lead",
+    shortTitle: "AUS vs ENG 3rd T20I: Overton's 5/12",
+    metaTitle: "Jamie Overton's 5/12 Destroys Australia as England Take 2-1 T20I Series Lead",
+    metaDescription: "Jamie Overton took a career-best 5/12 as Australia were bowled out for 108 at the Gabba. England chased the DLS target to take a 2-1 series lead.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "28 November 2026",
+    isoDate: "2026-11-28T00:00:00+05:30",
+    author: "RAMJI247 Cricket Editorial Desk",
+    heroImage: '/images/blog/ramji247cricket-live-28-nov-2026.webp',
+    heroImageAlt: "Fast bowler celebrating after taking a wicket in an international T20 match",
+    heroImageCaption: "Jamie Overton's career-best five-wicket haul powered England to a dominant win at the Gabba.",
+    heroImageWidth: 506,
+    heroImageHeight: 500,
+    summary: "Jamie Overton claimed career-best figures of 5/12 as Australia were bowled out for 108 at the Gabba, and England chased a revised DLS target of 93 in 8.5 overs to lead the T20I series 2-1.",
+    tableOfContents: [
+      { id: "overton-career-best", label: "Overton delivers a career-best spell" },
+      { id: "australia-no-rhythm", label: "Australia never found their rhythm" },
+      { id: "england-complete-chase", label: "England complete the chase" },
+      { id: "match-at-glance", label: "Match at a glance" },
+      { id: "whats-next", label: "What's next?" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overton-career-best">Overton delivers a career-best spell</h2>
+      <p>England took a 2-1 lead in the five-match T20I series after beating Australia by seven wickets under DLS at the Gabba on November 27.</p>
+      <p>Jamie Overton produced the defining performance, taking 5/12 as Australia were bowled out for 108 in 16.5 overs. It was Australia's lowest home total when batting first in a men's T20 international.</p>
+      <h2 id="australia-no-rhythm">Australia never found their rhythm</h2>
+      <p>England's bowlers kept the pressure on and prevented the hosts from building a meaningful partnership. Overton's five-wicket haul left Australia with a below-par total on a rain-affected evening.</p>
+      <p>The result was particularly damaging for Australia because England had already won the second T20I after the hosts claimed the opening match.</p>
+      <h2 id="england-complete-chase">England complete the chase</h2>
+      <p>Rain shortened England's reply and set a revised target of 93 from 16 overs. England reached 93/3 in 8.5 overs, winning with seven wickets in hand.</p>
+      <p>The result gave England a 2-1 advantage with two matches remaining.</p>
+      <h2 id="match-at-glance">Match at a glance</h2>
+      <p>Australia: 108 all out in 16.5 overs. England: 93/3 in 8.5 overs (DLS target: 93). Result: England won by seven wickets. Player of the Match: Jamie Overton. Bowling: 5/12.</p>
+      <h2 id="whats-next">What's next?</h2>
+      <p>The fourth T20I is scheduled for November 29 at the Sydney Cricket Ground. England can seal the series with another victory, while Australia need a response to keep the contest alive.</p>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>Overton's five-for turned the match on its head and put England in control of the series. The next game in Sydney now carries extra pressure for the home side.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ICC official match centre: <a href="https://www.icc-cricket.com/matches/270244/australia-vs-england" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">icc-cricket.com</a></li>
+        <li>ABC News – third T20I report: <a href="https://www.abc.net.au/news/2026-11-27/australia-vs-england-3rd-t20i-at-the-gabba/107435858" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">abc.net.au</a></li>
+        <li>Cricbuzz series schedule: <a href="https://www.cricbuzz.com/cricket-series/11876/tue-24-nov-2026/matches" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">cricbuzz.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared from sources available on 28 November 2026.
+      </p>
+    `
+  },
+  {
+    slug: 'india-vs-new-zealand-2nd-test-hagley-oval-pitch-report-2026',
+    title: "India vs New Zealand 2nd Test: Hagley Oval Curator Promises a More Balanced Pitch",
+    shortTitle: "IND vs NZ 2nd Test: Hagley Oval Pitch Report",
+    metaTitle: "India vs New Zealand 2nd Test: Hagley Oval Curator Promises a More Balanced Pitch",
+    metaDescription: "After a high-scoring draw in Wellington, Hagley Oval curator Jayden Tohill expects early help for bowlers before the Christchurch pitch settles for batting.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "26 November 2026",
+    isoDate: "2026-11-26T00:00:00+05:30",
+    author: "RAMJI247 Cricket Editorial Desk",
+    heroImage: '/images/blog/ramji247cricket-live-26-nov-2026.webp',
+    heroImageAlt: "Fast bowler delivering a red cricket ball during a Test match",
+    heroImageCaption: "India and New Zealand prepare for the second Test at Hagley Oval in Christchurch.",
+    heroImageWidth: 562,
+    heroImageHeight: 455,
+    summary: "Ahead of the second Test starting November 27 in Christchurch, Hagley Oval curator Jayden Tohill expects early bowling assistance before the surface settles for batting as India chase vital WTC points.",
+    tableOfContents: [
+      { id: "christchurch-spotlight", label: "Christchurch gets the spotlight after Wellington draw" },
+      { id: "balanced-surface", label: "Curator expects a balanced surface" },
+      { id: "why-test-matters", label: "Why this Test matters for India" },
+      { id: "what-to-watch", label: "What to watch" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="christchurch-spotlight">Christchurch gets the spotlight after Wellington draw</h2>
+      <p>India and New Zealand move to Hagley Oval for the second and final Test, starting Friday, November 27. The opening Test in Wellington ended in a draw after 1,327 runs and only 24 wickets.</p>
+      <p>India had declared at 720/9, but New Zealand's lower order held firm on the final day to save the match.</p>
+      <h2 id="balanced-surface">Curator expects a balanced surface</h2>
+      <p>Hagley Oval head curator Jayden Tohill said he is aiming for a balanced pitch. He expects the surface to offer assistance to bowlers early before becoming better for batting as the match progresses.</p>
+      <p>Tohill cautioned against using the recent India A versus New Zealand A game at the venue as a direct guide, explaining that pitch preparation had been affected by unusual weather.</p>
+      <h2 id="why-test-matters">Why this Test matters for India</h2>
+      <p>India remain fourth in the World Test Championship standings. Reuters reports that they need to win their remaining six Tests and also rely on other results to keep their hopes of reaching the next final alive.</p>
+      <p>That makes Christchurch important, especially after India came close to forcing a result in Wellington.</p>
+      <h2 id="what-to-watch">What to watch</h2>
+      <p>The first session could be important if the new ball moves under Christchurch conditions. Batters who get through the early spell may find better scoring opportunities later.</p>
+      <p>India's pace attack, including Jasprit Bumrah after his return to Test cricket, will be central to the visitors' hopes.</p>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>A more balanced Hagley Oval surface could produce the contest Wellington did not. India need a win, while New Zealand will look to use home conditions to close the series strongly.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Reuters – India chase Christchurch win to rekindle WTC hopes: <a href="https://www.reuters.com/sports/cricket/india-chase-christchurch-win-rekindle-word-test-championship-hopes-2026-11-26/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">reuters.com</a></li>
+        <li>Indian Express – curator targets balanced contest: <a href="https://indianexpress.com/article/sports/cricket/india-vs-new-zealand-2nd-test-christchurch-head-pitch-curator-balanced-contest-10979000/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indianexpress.com</a></li>
+        <li>ICC fixtures and results: <a href="https://www.icc-cricket.com/fixtures-results" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">icc-cricket.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared using the sources listed and information available on 26 November 2026.
+      </p>
+    `
+  },
   {
     slug: 'gukesh-vs-sindarov-world-chess-championship-game-2-preview',
     title: 'Gukesh Faces Sindarov Again: What to Watch in World Championship Game 2',
