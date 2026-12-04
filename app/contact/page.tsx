@@ -1,7 +1,7 @@
 'use client';
 
 import React from 'react';
-import { MessageCircle, ShieldCheck, CheckCircle2, ArrowRight } from 'lucide-react';
+import { MessageCircle, ShieldCheck, CheckCircle2, ArrowRight, Mail } from 'lucide-react';
 import { Breadcrumb, SITE_CONFIGS, WHATSAPP_LINK, WHATSAPP_NUMBER } from '@ramji/shared';
 
 const config = SITE_CONFIGS.ramji3;
@@ -13,7 +13,7 @@ export default function ContactPage() {
 
       <div className="text-center max-w-2xl mx-auto my-8">
         <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-          Ramji3 Verified Support Desk
+          RAMJI247 Verified Support Desk
         </h1>
         <p className="text-xs sm:text-sm text-neutral-400 mt-2">
           Connect immediately with our WhatsApp team for ID registration, rapid payouts, and live match trading.
@@ -51,6 +51,25 @@ export default function ContactPage() {
           <span>Chat on WhatsApp (+91 {WHATSAPP_NUMBER})</span>
           <ArrowRight size={18} />
         </a>
+
+        <div className="mt-6 pt-6 border-t border-white/10 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+          <div>
+            <span className="text-xs font-bold text-white flex items-center gap-1.5">
+              <Mail size={14} className="text-emerald-400" />
+              <span>Official Email Support</span>
+            </span>
+            <p className="text-[11px] text-neutral-400 mt-1">
+              For verification, compliance inquiries, or editorial corrections:
+            </p>
+          </div>
+          <a
+            href="mailto:support@ramji247cricket.live"
+            className="inline-flex items-center gap-2 px-3 py-2 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:text-white hover:bg-emerald-500/20 font-mono text-xs font-bold transition-colors shrink-0"
+          >
+            <Mail size={14} />
+            <span>support@ramji247cricket.live</span>
+          </a>
+        </div>
       </div>
     </div>
   );
