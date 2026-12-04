@@ -20,6 +20,73 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'gukesh-vs-sindarov-world-chess-championship-game-2-preview',
+    title: 'Gukesh Faces Sindarov Again: What to Watch in World Championship Game 2',
+    shortTitle: 'Gukesh vs Sindarov World Championship Game 2',
+    metaTitle: 'Gukesh Faces Sindarov Again: What to Watch in World Championship Game 2',
+    metaDescription: 'Gukesh and Sindarov drew their 38-move World Championship opener. Game 2 is scheduled for November 25, with the Indian champion playing White.',
+    category: 'Daily Sports Editorial',
+    readTime: '2 Min Read',
+    publishedDate: '25 November 2026',
+    isoDate: '2026-11-25T00:00:00+05:30',
+    author: 'RAMJI247 Sports Editorial Desk',
+    heroImage: '/images/blog/ramji247cricket-live-25-nov-2026.webp',
+    heroImageAlt: 'Two elite chess players concentrating over a chessboard during a world championship match',
+    heroImageCaption: 'Gukesh and Sindarov begin Game 2 level after a tense 38-move opening draw.',
+    summary: 'Defending champion D Gukesh and challenger Javokhir Sindarov enter Game 2 of the 2026 FIDE World Championship in Geneva level at 0.5–0.5 after a 38-move draw, with Gukesh set to play White on November 25.',
+    tableOfContents: [
+      { id: 'opening-game-level', label: 'The opening game ended level' },
+      { id: 'game-2-change', label: 'Game 2 brings a change' },
+      { id: 'two-20-year-olds', label: 'A match between two 20-year-olds' },
+      { id: 'what-fans-watch', label: 'What should fans watch?' },
+      { id: 'sources', label: 'Sources' }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="opening-game-level">The opening game ended level</h2>
+      <p>
+        The 2026 FIDE World Championship began with a draw between defending champion D Gukesh and challenger Javokhir Sindarov in Geneva. Their first game ended after 38 moves, leaving the match score at 0.5–0.5.
+      </p>
+      <p>
+        Playing Black, Gukesh faced pressure in the Berlin Defence but held his position and secured the draw.
+      </p>
+
+      <h2 id="game-2-change">Game 2 brings a change</h2>
+      <p>
+        Gukesh is scheduled to play White in the second game on Wednesday, November 25, at 3:00 PM Central European Time — 7:30 PM IST.
+      </p>
+      <p>
+        Having White gives the Indian champion the first move, but it does not automatically mean an advantage. Opening preparation and middle-game decisions will matter more.
+      </p>
+
+      <h2 id="two-20-year-olds">A match between two 20-year-olds</h2>
+      <p>
+        Both players are 20. Gukesh is defending the world title, while Sindarov is making his first appearance in a World Championship match.
+      </p>
+      <p>
+        The match is scheduled over 14 classical games. The first player to reach 7.5 points becomes champion; tiebreaks apply if the score remains level.
+      </p>
+
+      <h2 id="what-fans-watch">What should fans watch?</h2>
+      <p>
+        The key question is whether either player chooses a sharper approach in Game 2. Gukesh has White, while Sindarov will look to challenge the champion without taking unnecessary risks.
+      </p>
+      <p>
+        Consistency, time management and recovery from difficult positions will be crucial across the match.
+      </p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>FIDE official report: <a href="https://www.fide.com/salesforce-fide-world-championship-match-a-draw-in-the-opening-game/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">fide.com (Opening Game Report)</a></li>
+        <li>FIDE games and schedule: <a href="https://worldchampionship.fide.com/games" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">worldchampionship.fide.com</a></li>
+      </ul>
+
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Prepared from the sources listed and information available on 25 November 2026.
+      </p>
+    `
+  },
+  {
     slug: 'india-a-vs-pakistan-a-rising-stars-cup-result-2026',
     title: "India A vs Pakistan A: Hasan Nawaz Leads 48-Run Win as Tilak Varma's Century Goes in Vain",
     shortTitle: 'India A vs Pakistan A Rising Stars Result',
