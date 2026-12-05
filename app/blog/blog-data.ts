@@ -22,6 +22,114 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'andhra-baroda-reach-smat-final-december-4-2026',
+    title: "Andhra Reach Maiden SMAT Final as Baroda Storm Past Vidarbha",
+    shortTitle: "Andhra & Baroda Reach SMAT 2026 Final",
+    metaTitle: "Andhra Reach Maiden SMAT Final as Baroda Storm Past Vidarbha",
+    metaDescription: "Andhra beat Punjab by five wickets to reach their first Syed Mushtaq Ali Trophy final. Baroda joined them after a seven-wicket win over Vidarbha.",
+    category: "Daily Sports Brief",
+    readTime: "2–3 Min Read",
+    publishedDate: "4 December 2026",
+    isoDate: "2026-12-04T00:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-04-dec-2026.webp',
+    heroImageAlt: "Illustrative domestic T20 cricket teams celebrating after a match beneath stadium lights",
+    heroImageCaption: "Andhra’s first SMAT final is confirmed, while Baroda arrive after a rapid-fire chase.",
+    heroImageWidth: 424,
+    heroImageHeight: 724,
+    summary: "Andhra chased 204 against Punjab to book their maiden Syed Mushtaq Ali Trophy final, where they will face Baroda on 6 December in Nagpur after Jitesh Sharma’s 51* off 17 balls powered Baroda past Vidarbha.",
+    tableOfContents: [
+      { id: "story-20s", label: "The story in 20 seconds" },
+      { id: "andhra-history", label: "Andhra make history" },
+      { id: "jitesh-sprint", label: "Jitesh turns the chase into a sprint" },
+      { id: "final-confirmed", label: "Final now confirmed" },
+      { id: "takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="story-20s">The story in 20 seconds</h2>
+      <p>The Syed Mushtaq Ali Trophy final is set. Andhra booked a historic first appearance in the title match, while Baroda produced a commanding chase to secure their place on 4 December.</p>
+      <ul>
+        <li>Andhra chased 204 against Punjab, winning by five wickets with five balls remaining.</li>
+        <li>Shaik Rasheed scored 70, while Ashwin Hebbar added 66.</li>
+        <li>Baroda chased Vidarbha’s 162-run target in only 14.4 overs.</li>
+        <li>Jitesh Sharma smashed an unbeaten 51 from 17 balls as Baroda won by seven wickets.</li>
+      </ul>
+      <h2 id="andhra-history">Andhra make history</h2>
+      <p>Punjab posted 203/8, but Andhra responded with 204/5 in 19.1 overs. Rasheed and Hebbar gave the chase its backbone, and the result sent Andhra into their maiden SMAT final.</p>
+      <h2 id="jitesh-sprint">Jitesh turns the chase into a sprint</h2>
+      <p>Baroda’s chase was just as emphatic. After Vidarbha made 161/7, Baroda reached 167/3 in 14.4 overs. Jitesh’s unbeaten 51 from 17 deliveries brought the finishing power, with seven sixes in his innings.</p>
+      <h2 id="final-confirmed">Final now confirmed</h2>
+      <p>Baroda and Andhra will meet in the final on 6 December at the VCA Stadium in Nagpur. Baroda bring experience; Andhra arrive with the momentum of a historic breakthrough.</p>
+      <h2 id="takeaway">The takeaway</h2>
+      <p>Two different routes, one final. Andhra showed resilience under pressure, while Baroda demonstrated how quickly a T20 chase can be taken away from the opposition.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Hindustan Times – SMAT live updates and final confirmation: <a href="https://www.hindustantimes.com/cricket/syed-mushtaq-ali-trophy-live-score-delhi-vs-kerala-punjab-andhra-rajasthan-mumbai-baroda-smat-latest-updates-december-4-101796356400427.html" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">hindustantimes.com</a></li>
+        <li>India Today – SMAT results: <a href="https://www.indiatoday.in/live-score/series/smat-2026-15711-0" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indiatoday.in</a></li>
+        <li>Cricketerstales – 4 December SMAT round-up: <a href="https://cricketerstales.com/round-up/syed-mushtaq-ali-trophy-2026-round-up-4-dec-2026/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">cricketerstales.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Image note: AI-generated illustrative visual, not a documentary photograph of the named players or match. Prepared on 4 December 2026.
+      </p>
+    `
+  },
+  {
+    slug: 'ashwin-gambhir-christchurch-comments-siraj-selection-debate',
+    title: "Ashwin Questions Gambhir’s Christchurch Remarks: The Siraj Selection Debate Explained",
+    shortTitle: "Ashwin Questions Gambhir Over Siraj Debate",
+    metaTitle: "Ashwin Questions Gambhir’s Christchurch Remarks: The Siraj Selection Debate Explained",
+    metaDescription: "Ravichandran Ashwin has criticised Gautam Gambhir’s post-series comments after India’s 0-0 draw in New Zealand. Here is the issue in brief.",
+    category: "Daily Sports Editorial",
+    readTime: "2 Min Read",
+    publishedDate: "3 December 2026",
+    isoDate: "2026-12-03T00:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-03-dec-2026.webp',
+    heroImageAlt: "Ravichandran Ashwin and Gautam Gambhir during separate cricket media appearances",
+    heroImageCaption: "Illustrative press-conference scene representing the selection debate.",
+    heroImageWidth: 571,
+    heroImageHeight: 455,
+    summary: "Following India’s 0-0 Test series draw in New Zealand, former spinner Ravichandran Ashwin questioned the tone of head coach Gautam Gambhir’s post-series remarks around Mohammed Siraj’s omission from both Tests.",
+    tableOfContents: [
+      { id: "quick-read", label: "Quick read" },
+      { id: "how-debate-started", label: "How the debate started" },
+      { id: "ashwin-remarks", label: "Ashwin says the discussion became personal" },
+      { id: "cricket-question", label: "The cricket question remains" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="quick-read">Quick read</h2>
+      <ul>
+        <li>India’s two-Test series in New Zealand ended 0-0.</li>
+        <li>Gambhir defended the team management’s selection decisions.</li>
+        <li>Ashwin said the debate should stay focused on cricket and selection.</li>
+        <li>Mohammed Siraj’s omission from both Tests became a central talking point.</li>
+      </ul>
+      <h2 id="how-debate-started">How the debate started</h2>
+      <p>India’s 0-0 Test series draw in New Zealand has been followed by a debate over team selection. One major question was why fast bowler Mohammed Siraj did not feature in either Test.</p>
+      <p>After the rain-affected Christchurch match, head coach Gautam Gambhir strongly defended the decisions made by the team management and pushed back at outside criticism.</p>
+      <h2 id="ashwin-remarks">Ashwin says the discussion became personal</h2>
+      <p>Former India spinner Ravichandran Ashwin criticised the tone of Gambhir’s remarks. Ashwin argued that a straightforward question about selection should not become a debate about patriotism or the credentials of those offering opinions.</p>
+      <p>Ashwin also raised concerns about how public comments around Siraj’s form could affect a player’s confidence and the dressing-room environment. These are Ashwin’s views, not an official finding about internal team discussions.</p>
+      <h2 id="cricket-question">The cricket question remains</h2>
+      <p>The wider issue is the team’s combination and its ability to take 20 wickets in challenging conditions. India drew the series 0-0, but the selection debate has continued because Siraj was not used in either match.</p>
+      <p>India’s next major Test assignment is the home series against Australia in January 2027.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Indian Express – Ashwin responds, 3 December 2026: <a href="https://indianexpress.com/article/sports/cricket/ashwin-slams-gautam-gambhir-new-zealand-test-press-conference-10989292/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indianexpress.com</a></li>
+        <li>Reuters – Gambhir faces criticism, 2 December 2026: <a href="https://www.reuters.com/sports/cricket/india-coach-gambhir-under-fire-attack-former-players-2026-12-02/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Independent factual sports journalism prepared on 3 December 2026.
+      </p>
+    `
+  },
+  {
     slug: 'sunil-gavaskar-gautam-gambhir-response-december-2-2026',
     title: "Sunil Gavaskar Chooses Team India's Focus Over a Public Row With Gautam Gambhir",
     shortTitle: "Gavaskar Responds to Gambhir Remarks",
