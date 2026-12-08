@@ -22,6 +22,251 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'chennaiyin-fc-northeast-united-3-1-comeback-win-2026',
+    title: "Chennaiyin FC Turn the Match Around to Beat NorthEast United 3–1",
+    shortTitle: "Chennaiyin FC Turn the Match Around to Beat NorthEast",
+    metaTitle: "Chennaiyin FC Beat NorthEast United 3–1 After Comeback in ISL",
+    metaDescription: "Chennaiyin FC came from behind to beat NorthEast United 3-1 in Guwahati. Irfan Yadwad, Emmanuel Imanishimwe and Bryce Miranda scored.",
+    category: "Football",
+    readTime: '3 Min Read',
+    publishedDate: "7 December 2026",
+    isoDate: "2026-12-07T00:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-07-dec-2026.webp',
+    heroImageAlt: "Footballer celebrating a goal with teammates during a floodlit Indian league match; illustrative image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 724,
+    summary: "An early setback did not derail the visitors. Three different scorers completed a comeback win in Guwahati and extended Chennaiyin’s unbeaten run.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "how-the-goals-arrived", label: "How the Goals Arrived" },
+      { id: "the-comeback-started-with-patience", label: "The Comeback Started with Patience" },
+      { id: "bryce-miranda-put-it-beyond-doubt", label: "Bryce Miranda Put IT Beyond Doubt" },
+      { id: "what-the-result-means", label: "What the Result Means" },
+      { id: "next-fixture", label: "Next Fixture" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>Football matches can change quickly, and Chennaiyin FC showed exactly how. After conceding early against NorthEast United in Guwahati on 6 December, the visitors responded with three goals to claim a 3–1 Indian Super League victory and their first away win of the season.</p>
+      <h2 id="how-the-goals-arrived">How the Goals Arrived</h2>
+      <ul>
+        <li>5’: Alaaeddine Ajaraie put NorthEast United ahead.</li>
+        <li>26’: Irfan Yadwad levelled for Chennaiyin.</li>
+        <li>44’: Emmanuel Imanishimwe headed Chennaiyin into the lead.</li>
+        <li>88’: Bryce Miranda sealed the 3–1 win.</li>
+      </ul>
+      <h2 id="the-comeback-started-with-patience">The Comeback Started with Patience</h2>
+      <p>Chennaiyin kept pushing after falling behind. Madih Talal created the equaliser for Irfan Yadwad, while Nikola Stojanović’s corner led to Imanishimwe’s first-half header. The visitors went into the break ahead and carried that confidence into the second half.</p>
+      <h2 id="bryce-miranda-put-it-beyond-doubt">Bryce Miranda Put IT Beyond Doubt</h2>
+      <p>The decisive third goal arrived in the 88th minute. Madih Talal released substitute Bryce Miranda on the counter, and Miranda finished from outside the box to settle the contest.</p>
+      <h2 id="what-the-result-means">What the Result Means</h2>
+      <p>The club described it as its first away win of the season. The official league match centre recorded the 3–1 scoreline and the four goalscorers. For Chennaiyin, the comeback adds momentum; for NorthEast United, it is a reminder that an early lead needs to be protected for the full match.</p>
+      <h2 id="next-fixture">Next Fixture</h2>
+      <p>Chennaiyin are scheduled to return home to face Churchill Brothers on 10 December. The team will look to carry the attacking energy from Guwahati into that next game.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Final score: NorthEast United 1–3 Chennaiyin</li>
+        <li>Equaliser: Irfan Yadwad (26’)</li>
+        <li>Go-ahead goal: Emmanuel Imanishimwe (44’)</li>
+        <li>Late seal: Bryce Miranda (88’)</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Chennaiyin FC – Official match report, 6 December 2026: <a href="https://chennaiyinfc.com/isl-2026-27-chennaiyin-fc-stage-comeback-to-secure-impressive-3-1-win-over-northeast-united/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">chennaiyinfc.com</a></li>
+        <li>Indian Super League – Official match centre: <a href="https://www.indiansuperleague.com/matchcentre/194678" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indiansuperleague.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Match events are based on the club’s official report and the ISL match centre for the game played on 6 December 2026. Editorial note: This article is a concise sports-news explainer. Update it only when a verified official result or new development is available.
+      </p>
+    `
+  },
+  {
+    slug: 'india-seven-medals-asian-rowing-championships-pune-2026',
+    title: "India Wins Seven Medals at Asian U19 and U23 Rowing Championships in Pune",
+    shortTitle: "India Wins Seven Medals at Asian U19 and U23 Rowing",
+    metaTitle: "India Wins Seven Medals at Asian Rowing Championships 2026 in Pune",
+    metaDescription: "Indian rowers won seven medals, including two gold, at the Asian U19 and U23 Rowing Championships in Pune on December 6, 2026.",
+    category: "Rowing",
+    readTime: '3 Min Read',
+    publishedDate: "6 December 2026",
+    isoDate: "2026-12-06T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-06-dec-2026-b.webp',
+    heroImageAlt: "Indian rowing crew racing together on a lake at a rowing championship; illustrative sports image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 724,
+    summary: "Two gold, two silver and three bronze medals put the Indian contingent in the spotlight as Pune hosts the continental championships after 21 years.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-medal-tally", label: "The Medal Tally" },
+      { id: "where-india-won-gold", label: "Where India Won Gold" },
+      { id: "the-silver-and-bronze-medals", label: "The Silver and Bronze Medals" },
+      { id: "why-the-venue-is-significant", label: "Why the Venue Is Significant" },
+      { id: "more-races-to-come", label: "More Races to Come" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>While cricket often takes the headlines, Indian athletes are making their mark in other arenas too. At the Asian Under-19 and Under-23 Rowing Championships in Pune, Indian rowers collected seven medals on December 6: two gold, two silver and three bronze.</p>
+      <h2 id="the-medal-tally">The Medal Tally</h2>
+      <ul>
+        <li>Gold: 2</li>
+        <li>Silver: 2</li>
+        <li>Bronze: 3</li>
+        <li>More than 450 athletes from 17 Asian countries are participating in the championships.</li>
+      </ul>
+      <h2 id="where-india-won-gold">Where India Won Gold</h2>
+      <p>India topped the podium in the Under-23 men’s Lightweight Quadruple Sculls, with Jaspal Singh, Aviraj, Sindar and Ajay in the crew. The country also won gold in the Under-23 men’s Eight event.</p>
+      <h2 id="the-silver-and-bronze-medals">The Silver and Bronze Medals</h2>
+      <p>India’s silver medals came in the Under-23 women’s Lightweight Coxless Four and the Under-19 men’s Single Sculls, where Saksham finished second. Bronze medals were secured in the Under-19 men’s Double Sculls, Under-23 men’s Single Sculls and Under-19 men’s Eight.</p>
+      <h2 id="why-the-venue-is-significant">Why the Venue Is Significant</h2>
+      <p>Pune is hosting the Asian championships after a gap of 21 years. Bringing a major continental event back to the city gives local spectators a chance to watch elite rowing and offers Indian athletes an important home competition.</p>
+      <h2 id="more-races-to-come">More Races to Come</h2>
+      <p>The championship is scheduled to conclude on December 7, with additional finals across categories. The medal count reported on December 6 may therefore change as the remaining races are completed.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Total medals: 7</li>
+        <li>Gold: 2 | Silver: 2 | Bronze: 3</li>
+        <li>Participating nations: 17</li>
+        <li>Athletes: 450+ reported</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Akashvani News – India wins seven medals, including two gold, at Asian Rowing Championships: <a href="https://newsonair.gov.in/india-wins-seven-medals-including-two-gold-at-asian-rowing-championships/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">newsonair.gov.in</a></li>
+        <li>IndiaSportsHub – Latest Indian sport updates: <a href="https://www.indiasportshub.com/?p=37536" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indiasportshub.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        This article reflects the medal tally reported on December 6. The championships were due to conclude on December 7, so the final tally could change. Editorial note: Written for sports news and general information. Verify live or changing scores against the linked official source before updating the article.
+      </p>
+    `
+  },
+  {
+    slug: 'india-u19-women-england-5-0-t20-series-sweep-2026',
+    title: "India U19 Women Complete a 5–0 Clean Sweep Against England: The Young Bowlers Set the Tone",
+    shortTitle: "India U19 Women Complete a 5–0 Clean Sweep Against",
+    metaTitle: "India U19 Women Sweep England 5–0 in T20 Series | Ramji247 Cricket Live",
+    metaDescription: "India U19 Women beat England by seven wickets in Surat to complete a 5–0 T20 series sweep. Key performances and match figures inside.",
+    category: "Series Result",
+    readTime: '3 Min Read',
+    publishedDate: "6 December 2026",
+    isoDate: "2026-12-06T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-06-dec-2026-a.webp',
+    heroImageAlt: "India U19 Women Complete a 5–0 Clean Sweep Against England: The Young Bowlers Set the Tone — illustrative cricket editorial image.",
+    heroImageCaption: "Illustrative AI-generated editorial image; not a documentary photograph of the match or players.",
+    heroImageWidth: 473,
+    heroImageHeight: 185,
+    summary: "A seven-wicket win in Surat sealed the series. The final match showed how disciplined bowling and calm chasing can finish a dominant campaign.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-final-match", label: "The Final Match" },
+      { id: "the-players-who-made-the-difference", label: "The Players Who Made the Difference" },
+      { id: "why-a-50-sweep-is-important", label: "Why A 5–0 Sweep Is Important" },
+      { id: "a-result-worth-following", label: "A Result Worth Following" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>Five matches, five wins. India’s Under-19 women closed their T20 series against England with a 5–0 sweep on 6 December, finishing the campaign with another convincing performance in Surat.</p>
+      <h2 id="the-final-match">The Final Match</h2>
+      <ul>
+        <li>England U19 were bowled out for 119 in 18.3 overs.</li>
+        <li>Uma Kashvi led the attack with 3 wickets for 9 runs. Maitri Maniar and Palak Kumari took two wickets each.</li>
+        <li>India reached 123 for 3 in 16.3 overs and won by seven wickets.</li>
+      </ul>
+      <h2 id="the-players-who-made-the-difference">The Players Who Made the Difference</h2>
+      <p>Shreya Chawan top-scored with 39, while Ira Jadhav contributed 34. The chase stayed controlled rather than rushed, giving India a comfortable finish.</p>
+      <h2 id="why-a-50-sweep-is-important">Why A 5–0 Sweep Is Important</h2>
+      <p>A clean sweep is not just a headline number. It reflects consistency across different match situations: setting totals, chasing targets, taking early wickets and handling pressure. For young players, that experience can be as valuable as the trophy.</p>
+      <h2 id="a-result-worth-following">A Result Worth Following</h2>
+      <p>Youth cricket is where future senior players learn to make decisions under pressure. The next step is sustaining these performances as the level of opposition and expectations rise.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>India U19 Women won the final by 7 wickets and swept the series 5–0.</li>
+        <li>Uma Kashvi returned 3/9 in the final.</li>
+        <li>Shreya Chawan made 39 as India chased 120 in 16.3 overs.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Economic Times – India U-19 women thrash England 5–0 to sweep T20 series, 6 December 2026 detail.: <a href="https://economictimes.indiatimes.com/news/sports/cricket/india-u-19-women-thrash-england-5-0-to-sweep-t20-series/articleshow/136500166.cms" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">economictimes.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Score and player figures are from the published match report. Use the official scorecard if adding ball-by-ball Editorial standard: This article is written as a concise sports-news explainer.
+      </p>
+    `
+  },
+  {
+    slug: 'andhra-baroda-smat-final-2026-shaik-rasheed-ashwin-hebbar',
+    title: "Andhra’s First SMAT Final: Can Shaik Rasheed and Ashwin Hebbar Finish the Job Against Baroda?",
+    shortTitle: "Andhra’s First SMAT Final: Can Shaik Rasheed and Ashwin",
+    metaTitle: "Andhra’s First SMAT Final: Can Shaik Rasheed and Ashwin Hebbar Finish the Job Against Baroda?",
+    metaDescription: "Andhra reached their maiden Syed Mushtaq Ali Trophy final after chasing 204 against Punjab. Baroda await in the title match on 6 December.",
+    category: "Domestic Cricket — Final Preview",
+    readTime: '3 Min Read',
+    publishedDate: "5 December 2026",
+    isoDate: "2026-12-05T00:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-05-dec-2026.webp',
+    heroImageAlt: "Archival photograph of two Baroda batters during an earlier Syed Mushtaq Ali Trophy match.",
+    heroImageCaption: "India TV archive photograph of Baroda players from the 2024 Syed Mushtaq Ali Trophy; not from the 2026 semi-final.",
+    heroImageWidth: 1200,
+    heroImageHeight: 675,
+    summary: "Andhra reached their maiden Syed Mushtaq Ali Trophy final after chasing 204 against Punjab. Baroda await in the title match on 6 December.",
+    tableOfContents: [
+      { id: "the-story", label: "The story" },
+      { id: "the-main-points", label: "The main points" },
+      { id: "a-partnership-under-pressure", label: "A partnership under pressure" },
+      { id: "baroda-bring-their-own-momentum", label: "Baroda bring their own momentum" },
+      { id: "why-this-final-is-more-than-a-trophy-match", label: "Why this final is more than a trophy match" },
+      { id: "the-takeaway", label: "The takeaway" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The story</h2>
+      <p>At 30 for three while chasing 204, Andhra were staring at the kind of knockout squeeze that ends campaigns. Instead, Shaik Rasheed and Ashwin Hebbar turned the chase around.</p>
+      <p>Their 115-run fifth-wicket stand carried Andhra to a five-wicket win over Punjab and into the first Syed Mushtaq Ali Trophy final in the team’s history.</p>
+      <h2 id="the-main-points">The main points</h2>
+      <ul>
+        <li>Andhra chased Punjab’s 204-run target and won by five wickets.</li>
+        <li>Shaik Rasheed finished unbeaten on 78.</li>
+        <li>Ashwin Hebbar scored 66 from 28 balls.</li>
+        <li>The pair added 115 runs for the fifth wicket.</li>
+        <li>Andhra will meet Baroda in the final on 6 December.</li>
+      </ul>
+      <h2 id="a-partnership-under-pressure">A partnership under pressure</h2>
+      <p>The recovery was built on two different tempos. Rasheed anchored the chase with an unbeaten 78, while Hebbar’s 66 from only 28 deliveries supplied the acceleration. The partnership changed the match from a difficult chase into a realistic finish.</p>
+      <h2 id="baroda-bring-their-own-momentum">Baroda bring their own momentum</h2>
+      <p>Baroda booked the other final spot by beating Vidarbha by seven wickets. Jitesh Sharma’s unbeaten 51 from 17 balls gave the innings a late surge and underlined the depth of Baroda’s batting.</p>
+      <h2 id="why-this-final-is-more-than-a-trophy-match">Why this final is more than a trophy match</h2>
+      <p>For Andhra, the occasion is historic: a first appearance in the SMAT final. For Baroda, it is a chance to convert a strong campaign into a title. The contrast makes the final compelling—one side chasing a breakthrough, the other looking to complete its run.</p>
+      <h2 id="the-takeaway">The takeaway</h2>
+      <p>Andhra have already shown they can recover from early trouble. The final question is whether Rasheed and Hebbar can repeat that composure against a Baroda side that has explosive finishing power.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>CrackTarget – 5 December 2026 current-affairs sports summary, match report details: <a href="https://cracktarget.com/current-affairs-5-december-2026/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">cracktarget.com</a></li>
+        <li>The Indian Express – SMAT and cricket coverage: <a href="https://indianexpress.com/section/sports/cricketsection/india/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indianexpress.com</a></li>
+        <li>BCCI – official matches and results: <a href="https://www.bcci.tv/matches" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">bcci.tv</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        The linked photo is a clearly labelled 2024 archive image. Replace it with a licensed 2026 match photograph if you want a current-event image.
+      </p>
+    `
+  },
+  {
     slug: 'andhra-baroda-reach-smat-final-december-4-2026',
     title: "Andhra Reach Maiden SMAT Final as Baroda Storm Past Vidarbha",
     shortTitle: "Andhra & Baroda Reach SMAT 2026 Final",
