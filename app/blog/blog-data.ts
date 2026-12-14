@@ -22,6 +22,71 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'vijay-hazare-trophy-sai-sudharsan-231-vaibhav-sooryavanshi-102',
+    title: "231 and 102 in One Match: Vijay Hazare’s Young Captains Turn Opening Day Into a Run-Fest Sai Sudharsan led Tamil Nadu with a double century, while 15-year-old Vaibhav Sooryavanshi made List A",
+    shortTitle: "231 and 102 in One Match: Vijay Hazare’s Young Captains",
+    metaTitle: "Vijay Hazare Trophy: Sai Sudharsan 231, Vaibhav Sooryavanshi 102",
+    metaDescription: "Sai Sudharsan hit 231 and 15-year-old Vaibhav Sooryavanshi scored 102 on a record-breaking Vijay Hazare Trophy opening day in Rajkot.",
+    category: "Domestic Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "14 December 2026",
+    isoDate: "2026-12-14T00:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-14-dec-2026.webp',
+    heroImageAlt: "Young cricket batter celebrating a century with bat raised in a stadium; illustrative sports image.",
+    heroImageCaption: "Illustrative AI-generated sports image; not a documentary match photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 724,
+    summary: "captaincy history for Bihar.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "sudharsan-sets-the-standard", label: "Sudharsan Sets the Standard" },
+      { id: "sooryavanshi-makes-history", label: "Sooryavanshi Makes History" },
+      { id: "why-this-day-matters", label: "Why This Day Matters" },
+      { id: "the-bigger-domestic-picture", label: "The Bigger Domestic Picture" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>The opening day of the 2026–27 Vijay Hazare Trophy delivered a remarkable batting story in Rajkot. Tamil Nadu captain Sai Sudharsan struck 231, while Bihar’s teenage captain Vaibhav Sooryavanshi answered with a rapid 102. The two innings made the match one of the standout domestic cricket talking points of December 14.</p>
+      <h2 id="sudharsan-sets-the-standard">Sudharsan Sets the Standard</h2>
+      <ul>
+        <li>Sai Sudharsan scored 231 from 153 balls for Tamil Nadu.</li>
+        <li>His innings included 23 fours and nine sixes, according to India Today.</li>
+        <li>He made the double century on his first Vijay Hazare Trophy match as Tamil Nadu captain.</li>
+      </ul>
+      <h2 id="sooryavanshi-makes-history">Sooryavanshi Makes History</h2>
+      <ul>
+        <li>At 15, Vaibhav Sooryavanshi became the youngest captain in men’s List A cricket, according to reports.</li>
+        <li>He scored 102 from 42 balls for Bihar in the same match.</li>
+        <li>His century featured 13 sixes and came during a demanding chase.</li>
+      </ul>
+      <h2 id="why-this-day-matters">Why This Day Matters</h2>
+      <p>Sudharsan showed how to build a long innings without losing scoring momentum. Sooryavanshi showed how quickly a young batter can put pressure back on an opposition. Their contrasting styles made the same match a showcase of two different approaches to one-day batting.</p>
+      <h2 id="the-bigger-domestic-picture">The Bigger Domestic Picture</h2>
+      <p>The Vijay Hazare Trophy gives established India players and emerging names a chance to make an impression in the 50-over format. Strong performances can add to selection conversations, but one innings alone does not guarantee a national call-up.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Sai Sudharsan: 231 off 153</li>
+        <li>Vaibhav Sooryavanshi: 102 off 42</li>
+        <li>Sooryavanshi: youngest men&#x27;s List A captain</li>
+        <li>Tournament: Vijay Hazare Trophy 2026–27</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>India Today – Sai Sudharsan 231, Vaibhav Sooryavanshi 102, 14 December 2026: <a href="https://www.indiatoday.in/sports/cricket/story/vaibhav-sooryavanshi-102-sai-sudharsan-231-vijay-hazare-trophy-captaincy-debut-3060914-2026-12-14" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indiatoday.in</a></li>
+        <li>The Indian Express – Vaibhav Sooryavanshi smashes 41-ball hundred on captaincy debut, 14 December 2026: <a href="https://indianexpress.com/article/sports/cricket/vaibhav-sooryavanshi-41-ball-hundred-captaincy-debut-bihar-vs-tn-vht-11005133/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indianexpress.com</a></li>
+        <li>The Indian Express – Sai Sudharsan hits double hundred on TN captaincy debut, 14 December 2026 The two players&#x27; scores are drawn from same-day reporting. The article avoids treating domestic performances as guarantees of international selection.: <a href="https://indianexpress.com/article/sports/cricket/sai-sudharsan-double-century-captaincy-debut-tamil-nadu-vijay-hazare-trophy-11004906/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Concise factual explainer prepared on 14 December 2026. Featured image is illustrative.
+      </p>
+    `
+  },
+  {
     slug: 'india-south-africa-womens-test-gqeberha-draw-december-2026',
     title: "India and South Africa Share the Spoils After a Dramatic Gqeberha Test",
     shortTitle: "India and South Africa Share the Spoils After a Dramatic",
