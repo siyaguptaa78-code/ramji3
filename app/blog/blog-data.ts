@@ -22,6 +22,67 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'india-south-africa-womens-test-gqeberha-draw-december-2026',
+    title: "India and South Africa Share the Spoils After a Dramatic Gqeberha Test",
+    shortTitle: "India and South Africa Share the Spoils After a Dramatic",
+    metaTitle: "India vs South Africa Women’s Test: Gqeberha Thriller Ends in Draw",
+    metaDescription: "India and South Africa drew their Gqeberha Test on December 12 after a dramatic final session. Read the score summary and Harmanpreet Kaur milestone.",
+    category: "Women's Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "13 December 2026",
+    isoDate: "2026-12-13T00:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-13-dec-2026.webp',
+    heroImageAlt: "Two women's cricket players from opposing teams shake hands on a Test cricket ground; illustrative image.",
+    heroImageCaption: "Illustrative AI-generated cricket image; not a photograph of the specific match.",
+    heroImageWidth: 434,
+    heroImageHeight: 724,
+    summary: "A bold declaration created a tense finish, but India held on at 103/6. Harmanpreet Kaur’s maiden Test century was one of the defining moments.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-match-in-four-numbers", label: "The Match in Four Numbers" },
+      { id: "harmanpreets-landmark-day", label: "Harmanpreet’s Landmark Day" },
+      { id: "south-africas-late-push", label: "South Africa’s Late Push" },
+      { id: "why-the-draw-matters", label: "Why the Draw Matters" },
+      { id: "what-comes-next", label: "What Comes Next" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>The only Test between India Women and South Africa Women ended in a draw at St George’s Park, Gqeberha, on December 12. South Africa’s late declaration set India a demanding target in a short final-session chase, creating a finish that kept both teams under pressure until the last moments.</p>
+      <h2 id="the-match-in-four-numbers">The Match in Four Numbers</h2>
+      <p>India made 457 in their first innings. South Africa replied with 276, then declared their second innings at 358/6. Chasing 178 in 28 overs, India finished at 103/6 as the match ended in a draw.</p>
+      <h2 id="harmanpreets-landmark-day">Harmanpreet’s Landmark Day</h2>
+      <p>Harmanpreet Kaur produced her maiden Test century and was named Player of the Match. Her innings gave India a substantial first-innings platform and added another milestone to her international career.</p>
+      <h2 id="south-africas-late-push">South Africa’s Late Push</h2>
+      <p>The hosts chose an attacking declaration rather than settling for a slow finish. Their bowlers then made the chase uncomfortable, taking wickets in a cluster and bringing the match close to a dramatic result.</p>
+      <h2 id="why-the-draw-matters">Why the Draw Matters</h2>
+      <p>The result showed how quickly a Test can change when declarations, time and scoring pressure combine. Both sides had strong periods, and the final day offered a compelling advertisement for the women&#x27;s Test format.</p>
+      <h2 id="what-comes-next">What Comes Next</h2>
+      <p>The multi-format tour continues with the ODI leg. The first ODI is scheduled for December 16 at Paarl, followed by matches in Cape Town and Bloemfontein.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Result: Match drawn, 12 December</li>
+        <li>India: 457 &amp; 103/6</li>
+        <li>South Africa: 276 &amp; 358/6 declared</li>
+        <li>Harmanpreet Kaur: maiden Test century and Player of the Match</li>
+        <li>1st ODI: 16 December, Paarl</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BCCI – South Africa Women vs India Women, Only Test scorecard and match details: <a href="https://www.bcci.tv/matches/9d88cd92-4d2b-4901-bad2-884652a5f226/south-africa-women-vs-india-women/match-details" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">bcci.tv</a></li>
+        <li>India Today – India survive late South Africa scare to draw Gqeberha Test, 12 December 2026: <a href="https://www.indiatoday.in/sports/cricket/story/india-vs-south-africa-womens-test-dramatic-gqeberha-draw-smriti-mandhana-3060027-2026-12-12" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indiatoday.in</a></li>
+        <li>ICC – India’s batting brilliance in Gqeberha, 10 December 2026 The score summary follows the BCCI match centre. The story distinguishes the final draw from the earlier first-innings lead.: <a href="https://www.icc-cricket.com/news/india-significantly-ahead-after-batting-brilliance-in-gqeberha" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">icc-cricket.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: Concise factual explainer prepared on 13 December 2026. Featured image is illustrative.
+      </p>
+    `
+  },
+  {
     slug: 'chennaiyin-fc-northeast-united-3-1-comeback-win-2026',
     title: "Chennaiyin FC Turn the Match Around to Beat NorthEast United 3–1",
     shortTitle: "Chennaiyin FC Turn the Match Around to Beat NorthEast",
