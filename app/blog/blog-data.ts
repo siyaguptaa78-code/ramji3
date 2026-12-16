@@ -22,6 +22,132 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'india-women-south-africa-odi-series-2026-paarl-preview',
+    title: "India Women Prepare for South Africa ODI Series: Paarl Opener Brings a Fresh Test",
+    shortTitle: "India Women Prepare for South Africa ODI Series: Paarl",
+    metaTitle: "India Women vs South Africa ODI Series 2026: Paarl Match Preview",
+    metaDescription: "India women begin a three-match ODI series against South Africa at Paarl on December 16. Read the schedule, coach comments and key talking points.",
+    category: "Women’s Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "15 December 2026",
+    isoDate: "2026-12-15T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-15-dec-2026-b.webp',
+    heroImageAlt: "Indian women cricket team practising fielding drills outdoors before an international match; illustrative AI-generated sports image.",
+    heroImageCaption: "Illustrative AI-generated sports photograph; not an official event image.",
+    heroImageWidth: 434,
+    heroImageHeight: 362,
+    summary: "The three-match series begins at Boland Park on December 16, with ICC Women’s Championship points adding importance to the contest.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "what-the-coach-said", label: "What the Coach Said" },
+      { id: "a-quick-format-reset", label: "A Quick Format Reset" },
+      { id: "series-schedule", label: "Series Schedule" },
+      { id: "what-could-decide-the-opener", label: "What Could Decide the Opener?" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>India’s women are moving from Test cricket back to the 50-over format as they prepare to face South Africa in a three-match ODI series. The opening match is scheduled at Boland Park in Paarl on 16 December, with both teams looking to build momentum in the ICC Women’s Championship cycle.</p>
+      <h2 id="what-the-coach-said">What the Coach Said</h2>
+      <ul>
+        <li>Head coach Amol Muzumdar said India were prepared to respond to the challenges posed by South Africa.</li>
+        <li>He described the Paarl surface as looking good for batting after the team inspected the pitch.</li>
+        <li>The coach also said the team would assess its bowling combination for the white-ball format.</li>
+      </ul>
+      <h2 id="a-quick-format-reset">A Quick Format Reset</h2>
+      <p>India arrive after a dramatic drawn one-off Test at St George’s Park. Harmanpreet Kaur scored 131 in India’s first innings, while the team’s fourth-innings finish was 103/6 after South Africa declared at 358/6.</p>
+      <h2 id="series-schedule">Series Schedule</h2>
+      <ul>
+        <li>1st ODI: 16 December at Boland Park, Paarl.</li>
+        <li>2nd ODI: 19 December at Newlands, Cape Town.</li>
+        <li>3rd ODI: 22 December at Mangaung Oval, Bloemfontein.</li>
+      </ul>
+      <h2 id="what-could-decide-the-opener">What Could Decide the Opener?</h2>
+      <p>India will need to adapt quickly to the white-ball tempo, assess the surface and settle the bowling balance. South Africa have home conditions and will be keen to start strongly in a series carrying championship points.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>1st ODI: 16 December 2026</li>
+        <li>Venue: Boland Park, Paarl</li>
+        <li>Series: 3 ODIs</li>
+        <li>India coach: Amol Muzumdar</li>
+        <li>Previous Test: drawn one-off match</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>IANS – Amol Muzumdar says India will respond to challenges ahead of South Africa ODI series, 15 December 2026: <a href="https://ianslive.in/amol-muzumdar-says-india-will-respond-to-challenges-ahead-of-south-africa-odi-series--20261215201743" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">ianslive.in</a></li>
+        <li>BCCI – India Women in South Africa fixtures: <a href="https://www.bcci.tv/series/international/11ba38c8-30d4-438c-8214-0d5ffdc0d9ca/india-women-in-south-africa-9313" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">bcci.tv</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        This is a pre-match preview dated 15 December. The first ODI is scheduled for 16 December; no match result is implied. Editorial note: This short-form sports explainer is written for quick mobile reading. Verify any later match result or official update before republishing.
+      </p>
+    `
+  },
+  {
+    slug: 'india-u19-women-thailand-104-run-win-asia-cup-2026',
+    title: "India U19 Women Crush Thailand by 104 Runs to Finish Group A Unbeaten",
+    shortTitle: "India U19 Women Crush Thailand by 104 Runs to Finish",
+    metaTitle: "India U19 Women Beat Thailand by 104 Runs in U19 Asia Cup 2026",
+    metaDescription: "India U19 women defeated Thailand by 104 runs in Dubai. Kumari Palak scored 57 not out, Nidhi Mahto made 56 and Uma Kashvi took three wickets.",
+    category: "Women’s Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "15 December 2026",
+    isoDate: "2026-12-15T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-15-dec-2026-a.webp',
+    heroImageAlt: "Indian women cricketers in blue celebrating together after a match; illustrative AI-generated sports image.",
+    heroImageCaption: "Illustrative AI-generated sports photograph; not an official event image.",
+    heroImageWidth: 434,
+    heroImageHeight: 362,
+    summary: "Kumari Palak and Nidhi Mahto hit half-centuries before India’s bowlers restricted Thailand to 78 for eight in Dubai.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-batting-set-the-tone", label: "The Batting Set the Tone" },
+      { id: "bowlers-close-out-the-game", label: "Bowlers Close Out the Game" },
+      { id: "why-the-group-result-matters", label: "Why the Group Result Matters" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>India’s Under-19 women continued their strong run at the DP World Women’s U19 Asia Cup with a 104-run victory over Thailand on 15 December in Dubai. The win completed an unbeaten Group A campaign, with India finishing the league stage with three wins from three matches.</p>
+      <h2 id="the-batting-set-the-tone">The Batting Set the Tone</h2>
+      <ul>
+        <li>India posted 182/4 in 20 overs.</li>
+        <li>Kumari Palak top-scored with an unbeaten 57 from 34 balls.</li>
+        <li>Nidhi Mahto added 56 from 39 deliveries, giving India two half-centurions.</li>
+      </ul>
+      <h2 id="bowlers-close-out-the-game">Bowlers Close Out the Game</h2>
+      <p>Thailand finished on 78/8 in its 20 overs. Uma Kashvi led the bowling effort with 3/9, while India’s disciplined attack kept the required scoring rate out of reach.</p>
+      <h2 id="why-the-group-result-matters">Why the Group Result Matters</h2>
+      <p>The win gave India another convincing performance after earlier victories over Indonesia and Pakistan. An unbeaten group-stage record provides momentum heading into the next phase of the tournament.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>India’s combination of top-order runs and controlled bowling was the difference. The next challenge is to carry that balance into the knockout rounds.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>India: 182/4 (20 overs)</li>
+        <li>Thailand: 78/8 (20 overs)</li>
+        <li>Kumari Palak: 57* off 34</li>
+        <li>Nidhi Mahto: 56 off 39</li>
+        <li>Uma Kashvi: 3/9</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BCCI – Official India U19 Women vs Thailand match centre, 15 December 2026: <a href="https://www.bcci.tv/matches/904ae714-cd0b-4865-9e11-ab0fd53ff94f/india-under-19s-women-vs-thailand-under-19s-women/news" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">bcci.tv</a></li>
+        <li>CricketSaathi – Full scorecard, 15 December 2026 Scorecard details are from the BCCI match centre and supporting scorecard. The image is an illustration, not a photograph from the Dubai match.: <a href="https://www.cricketsaathi.in/scorecard/54814482" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">cricketsaathi.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">
+        Editorial note: This short-form sports explainer is written for quick mobile reading. Verify any later match result or official update before republishing.
+      </p>
+    `
+  },
+  {
     slug: 'vijay-hazare-trophy-sai-sudharsan-231-vaibhav-sooryavanshi-102',
     title: "231 and 102 in One Match: Vijay Hazare’s Young Captains Turn Opening Day Into a Run-Fest Sai Sudharsan led Tamil Nadu with a double century, while 15-year-old Vaibhav Sooryavanshi made List A",
     shortTitle: "231 and 102 in One Match: Vijay Hazare’s Young Captains",
