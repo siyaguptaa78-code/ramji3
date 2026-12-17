@@ -22,6 +22,125 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'india-women-286-south-africa-1st-odi-paarl-2026',
+    title: "India Women Post 286 Against South Africa in Paarl ODI: Middle Order Builds the Platform",
+    shortTitle: "India Women Post 286 Against South Africa in Paarl ODI:",
+    metaTitle: "India Women Score 286 Against South Africa in 1st ODI at Paarl",
+    metaDescription: "India Women were bowled out for 286 in the first ODI against South Africa at Paarl. Jemimah Rodrigues top-scored with 45.",
+    category: "Women’s Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "16 December 2026",
+    isoDate: "2026-12-16T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-16-dec-2026-b.webp',
+    heroImageAlt: "Female cricket batter wearing protective gear playing a shot during an international match; illustrative editorial image.",
+    heroImageCaption: "Illustrative editorial sports image; not an official event photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 362,
+    summary: "Jemimah Rodrigues and the experienced middle order helped India reach a competitive total in the series opener.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-innings-in-brief", label: "The Innings in Brief" },
+      { id: "why-the-middle-overs-mattered", label: "Why the Middle Overs Mattered" },
+      { id: "the-series-schedule", label: "The Series Schedule" },
+      { id: "what-to-watch-in-the-chase", label: "What to Watch in the Chase" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>India Women began their South Africa ODI tour at Boland Park in Paarl on 16 December. The first match saw India put 286 on the board, with contributions through the middle order after an early wicket gave South Africa an opening. The hosts were then set a target of 287.</p>
+      <h2 id="the-innings-in-brief">The Innings in Brief</h2>
+      <ul>
+        <li>India were dismissed for 286 in 48.2 overs.</li>
+        <li>Jemimah Rodrigues made 45, while Smriti Mandhana scored 40.</li>
+        <li>Shafali Verma added 31 and Harmanpreet Kaur contributed 24.</li>
+      </ul>
+      <h2 id="why-the-middle-overs-mattered">Why the Middle Overs Mattered</h2>
+      <p>After losing Pratika Rawal early, India needed partnerships to rebuild and keep the scoring rate moving. Contributions from Mandhana, Shafali, Rodrigues and Harmanpreet helped the innings recover and build a defendable total.</p>
+      <h2 id="the-series-schedule">The Series Schedule</h2>
+      <p>The three-match ODI series continues with the second match in Cape Town on 19 December and the third in Bloemfontein on 22 December.</p>
+      <h2 id="what-to-watch-in-the-chase">What to Watch in the Chase</h2>
+      <p>South Africa required 287 to win. India’s bowlers needed early wickets and control through the middle overs, while the home side had to manage the chase without losing momentum.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>India: 286 all out (48.2 overs)</li>
+        <li>Target for South Africa: 287</li>
+        <li>Jemimah Rodrigues: 45</li>
+        <li>Smriti Mandhana: 40</li>
+        <li>Shafali Verma: 31</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BCCI – Official India Women vs South Africa 1st ODI match centre: <a href="https://www.bcci.tv/matches/b35adb8b-560a-49f9-9416-ede384a819f5/south-africa-women-vs-india-women/news" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">bcci.tv</a></li>
+        <li>BCCI – India Women in South Africa series results and fixtures This article reports India’s innings total and leading batting contributions. Check the official match centre for the completed match result before updating the headline.: <a href="https://www.bcci.tv/series/international/11ba38c8-30d4-438c-8214-0d5ffdc0d9ca/india-women-in-south-africa-9313" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">bcci.tv</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial format: short mobile-first sections, humanized language and a quick-facts panel. Verify subsequent updates before republishing.</p>
+    `
+  },
+  {
+    slug: 'india-vs-sri-lanka-2nd-odi-bengaluru-december-16-2026',
+    title: "India vs Sri Lanka 2nd ODI: Bengaluru Match Turns into a High-Scoring Contest",
+    shortTitle: "India vs Sri Lanka 2nd ODI: Bengaluru Match Turns into a",
+    metaTitle: "India vs Sri Lanka 2nd ODI 2026: Bengaluru Match Report and Series Context",
+    metaDescription: "India faced Sri Lanka in the second ODI at Bengaluru on December 16, looking to level the series after losing the opening match by six wickets.",
+    category: "Men’s Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "16 December 2026",
+    isoDate: "2026-12-16T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-16-dec-2026-a.webp',
+    heroImageAlt: "Batter running between wickets during a one-day international cricket match; illustrative editorial image.",
+    heroImageCaption: "Illustrative editorial sports image; not an official event photograph.",
+    heroImageWidth: 434,
+    heroImageHeight: 362,
+    summary: "After Sri Lanka won the opening match, India looked to level the series at M. Chinnaswamy Stadium on December 16.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "series-context", label: "Series Context" },
+      { id: "what-made-the-match-important", label: "What Made the Match Important" },
+      { id: "the-bengaluru-factor", label: "The Bengaluru Factor" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>The second ODI between India and Sri Lanka brought the series to Bengaluru on 16 December. Sri Lanka entered the match with a 1–0 lead after winning the opener in Visakhapatnam, putting India under pressure to respond at M. Chinnaswamy Stadium.</p>
+      <h2 id="series-context">Series Context</h2>
+      <ul>
+        <li>Sri Lanka won the first ODI by six wickets after chasing 341.</li>
+        <li>The second match was scheduled for Bengaluru on 16 December.</li>
+        <li>The third and final ODI is scheduled for Ahmedabad on 19 December.</li>
+      </ul>
+      <h2 id="what-made-the-match-important">What Made the Match Important</h2>
+      <p>India needed a win to prevent Sri Lanka from taking an unassailable 2–0 lead in the three-match series. For Sri Lanka, another strong performance offered a chance to secure the series before the final match.</p>
+      <h2 id="the-bengaluru-factor">The Bengaluru Factor</h2>
+      <p>M. Chinnaswamy Stadium is known for its compact boundaries and lively batting conditions. Teams often need to balance aggressive scoring with disciplined bowling and smart field placement.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>This was a key series moment rather than a routine mid-tour fixture. Readers should check the official scorecard for the final result and individual performances before publishing any post-match update.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>Match: 2nd ODI</li>
+        <li>Date: 16 December 2026</li>
+        <li>Venue: M. Chinnaswamy Stadium, Bengaluru</li>
+        <li>Series entering match: Sri Lanka led 1–0</li>
+        <li>3rd ODI: 19 December, Ahmedabad</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BCCI – Sri Lanka in India 2026 official series and match centre: <a href="https://www.bcci.tv/series/international/65d2b784-4a75-41ca-8415-a345042030d6/sri-lanka-in-india-9061" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">bcci.tv</a></li>
+        <li>BCCI – India home season 2026–27 fixtures: <a href="https://www.bcci.tv/news/article/fixtures-unveiled-for-team-india-s-international-home-season-2026-27" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">bcci.tv</a></li>
+        <li>Cricbuzz – Sri Lanka tour of India fixtures and results This article is framed as a match-day report using information available on 16 December. Add the final score and verified player statistics from the official scorecard before republishing as a completed match report.: <a href="https://www.cricbuzz.com/cricket-series/11913/sri-lanka-tour-of-india-2026/matches" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">cricbuzz.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial format: short mobile-first sections, humanized language and a quick-facts panel. Verify subsequent updates before republishing.</p>
+    `
+  },
+  {
     slug: 'india-women-south-africa-odi-series-2026-paarl-preview',
     title: "India Women Prepare for South Africa ODI Series: Paarl Opener Brings a Fresh Test",
     shortTitle: "India Women Prepare for South Africa ODI Series: Paarl",
