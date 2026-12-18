@@ -22,6 +22,122 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'india-u19-women-unbeaten-group-stage-thailand-asia-cup-2026',
+    title: "India U19 Women Finish Group Stage Unbeaten After 104-Run Win Over Thailand",
+    shortTitle: "India U19 Women Finish Group Stage Unbeaten After 104-Run",
+    metaTitle: "India U19 Women Beat Thailand by 104 Runs, Finish Unbeaten",
+    metaDescription: "India U19 women beat Thailand by 104 runs in Dubai, with Kumari Palak and Nidhi Mahto scoring fifties to complete an unbeaten group stage.",
+    category: "Women’s Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "17 December 2026",
+    isoDate: "2026-12-17T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-17-dec-2026-b.webp',
+    heroImageAlt: "Illustrative sports editorial image relevant to women’s cricket • under-19 asia cup SOURCE & EDITORIAL NOTE • BCCI – Official India U19 Women vs Thailand match centre Match details are from the completed fixture on 15 December 2026. The article does not assume the outcome of later knockout matches.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 428,
+    heroImageHeight: 356,
+    summary: "Kumari Palak and Nidhi Mahto hit half-centuries as India completed three wins from three in Dubai.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "the-batters-built-a-big-total", label: "The Batters Built A Big Total" },
+      { id: "thailand-could-not-keep-up", label: "Thailand Could Not Keep UP" },
+      { id: "three-wins-three-tests", label: "Three Wins, Three Tests" },
+      { id: "why-this-result-matters", label: "Why This Result Matters" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>India’s Under-19 women closed their group campaign in style at the DP World Women’s U19 T20 Asia Cup. They beat Thailand by 104 runs on 15 December, defending 182/4 and finishing the group stage with a perfect record.</p>
+      <h2 id="the-batters-built-a-big-total">The Batters Built A Big Total</h2>
+      <ul>
+        <li>Kumari Palak remained unbeaten on 57 from 34 balls.</li>
+        <li>Nidhi Mahto made 56 from 39 deliveries.</li>
+        <li>Deeya Yadav added 32 as India reached 182/4.</li>
+      </ul>
+      <h2 id="thailand-could-not-keep-up">Thailand Could Not Keep UP</h2>
+      <p>Chasing 183, Thailand finished on 78/8. Uma Kashvi led the bowling effort with three wickets for nine runs.</p>
+      <h2 id="three-wins-three-tests">Three Wins, Three Tests</h2>
+      <p>India had already beaten Indonesia by nine wickets and Pakistan by 99 runs. The Thailand result completed an unbeaten Group A campaign.</p>
+      <h2 id="why-this-result-matters">Why This Result Matters</h2>
+      <p>A strong group-stage run gives the young side confidence, but knockout cricket brings a different pressure. The team will need to keep its batting discipline and bowling control.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>India’s 104-run win was built on two half-centuries and a sharp bowling display. The unbeaten record is a positive platform for the knockout stage.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>India U19: 182/4</li>
+        <li>Thailand U19: 78/8</li>
+        <li>Kumari Palak: 57* off 34</li>
+        <li>Nidhi Mahto: 56 off 39; Uma Kashvi: 3/9</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>bcci.tv: <a href="https://www.bcci.tv/matches/904ae714-cd0b-4865-9e11-ab0fd53ff94f/india-under-19s-women-vs-thailand-under-19s-women/stats" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">bcci.tv</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial note: Concise factual explainer prepared on 17 December 2026. Featured image is illustrative.</p>
+    `
+  },
+  {
+    slug: 'india-sri-lanka-2nd-odi-rohit-179-2026',
+    title: "Rohit Sharma’s 179 Powers India to 96-Run Win as Sri Lanka Series Heads for Decider",
+    shortTitle: "Rohit Sharma’s 179 Powers India to 96-Run Win as Sri",
+    metaTitle: "India vs Sri Lanka 2nd ODI: Rohit Sharma 179 Levels Series",
+    metaDescription: "Rohit Sharma scored 179 as India beat Sri Lanka by 96 runs in Bengaluru, levelling the series 1-1 ahead of the decider.",
+    category: "International Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "17 December 2026",
+    isoDate: "2026-12-17T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-17-dec-2026-a.webp',
+    heroImageAlt: "Illustrative sports editorial image relevant to international cricket • men’s odi SOURCE & EDITORIAL NOTE • Reuters – Rohit runs riot as India level series Score and figures are based on the second ODI played on 16 December 2026. The decider is scheduled for 19 December, subject to official updates.",
+    heroImageCaption: "Illustrative AI-generated sports image; not an official event photograph.",
+    heroImageWidth: 428,
+    heroImageHeight: 356,
+    summary: "India piled up 397 in Bengaluru to level the three-match ODI series 1–1. The final match is now the focus.",
+    tableOfContents: [
+      { id: "the-story", label: "The Story" },
+      { id: "rohit-set-the-tone", label: "Rohit Set the Tone" },
+      { id: "sri-lanka-fought-back", label: "Sri Lanka Fought Back" },
+      { id: "the-bowling-contribution", label: "The Bowling Contribution" },
+      { id: "what-the-decider-means", label: "What the Decider Means" },
+      { id: "the-takeaway", label: "The Takeaway" },
+      { id: "the-quick-take", label: "The Quick Take" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-story">The Story</h2>
+      <p>India responded emphatically after losing the opening ODI. Rohit Sharma’s 179 from 122 balls helped the hosts post 397/8 in Bengaluru, before Sri Lanka were bowled out for 301. The 96-run win levelled the series at 1–1.</p>
+      <h2 id="rohit-set-the-tone">Rohit Set the Tone</h2>
+      <p>The opener struck 16 fours and 11 sixes for his 37th ODI century. He shared a 143-run opening stand with Shubman Gill, who scored 52, while Ishan Kishan added 64.</p>
+      <h2 id="sri-lanka-fought-back">Sri Lanka Fought Back</h2>
+      <p>Dunith Wellalage scored 94 from 65 balls and Wanindu Hasaranga made 58 from 39. Their counterattack briefly gave the chase life, but India dismissed Sri Lanka for 301 in 39.4 overs.</p>
+      <h2 id="the-bowling-contribution">The Bowling Contribution</h2>
+      <p>Mohammed Siraj took three wickets. Jasprit Bumrah, Gurnoor Brar and Nitish Kumar Reddy claimed two each.</p>
+      <h2 id="what-the-decider-means">What the Decider Means</h2>
+      <p>With the series level, the third ODI becomes the deciding game. India will look to carry the batting momentum forward, while Sri Lanka will want a more complete performance.</p>
+      <h2 id="the-takeaway">The Takeaway</h2>
+      <p>India’s 96-run win was built around Rohit’s explosive hundred and a disciplined finish with the ball. The series is still alive.</p>
+      <h2 id="the-quick-take">The Quick Take</h2>
+      <ul>
+        <li>India: 397/8</li>
+        <li>Sri Lanka: 301 all out in 39.4 overs</li>
+        <li>Rohit Sharma: 179 off 122</li>
+        <li>Series: 1–1; decider scheduled for 19 December</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>reuters.com: <a href="https://www.reuters.com/sports/cricket/rohit-runs-riot-against-sri-lanka-india-roar-back-to-level-series-2026-12-16/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">Editorial note: Concise factual explainer prepared on 17 December 2026. Featured image is illustrative.</p>
+    `
+  },
+  {
     slug: 'india-women-286-south-africa-1st-odi-paarl-2026',
     title: "India Women Post 286 Against South Africa in Paarl ODI: Middle Order Builds the Platform",
     shortTitle: "India Women Post 286 Against South Africa in Paarl ODI:",
