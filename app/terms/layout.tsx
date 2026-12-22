@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   description: "Transparent match settlement criteria, rain/abandonment rules, and informational terms for RAMJI247 Live.",
   keywords: ["cricket settlement rules","rain match rules cricket","RAMJI247 live terms"],
   alternates: {
-    canonical: "https://ramji247cricket.live/terms",
+    canonical: "https://www.ramji247cricket.live/terms",
   },
   openGraph: {
     title: "Match Settlement & Terms of Information | RAMJI247",
     description: "Transparent match settlement criteria, rain/abandonment rules, and informational terms for RAMJI247 Live.",
-    url: "https://ramji247cricket.live/terms",
+    url: "https://www.ramji247cricket.live/terms",
     siteName: "RAMJI247",
     images: [
       {

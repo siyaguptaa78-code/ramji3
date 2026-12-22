@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   description: "Exclusive match-day odds boosts, deposit reload promotions, and live in-play perks on RAMJI247 Live.",
   keywords: ["live cricket odds boost","matchday bonus","RAMJI247 live promo"],
   alternates: {
-    canonical: "https://ramji247cricket.live/promotions",
+    canonical: "https://www.ramji247cricket.live/promotions",
   },
   openGraph: {
     title: "Match-Day Boosts & Live Bonuses | RAMJI247",
     description: "Exclusive match-day odds boosts, deposit reload promotions, and live in-play perks on RAMJI247 Live.",
-    url: "https://ramji247cricket.live/promotions",
+    url: "https://www.ramji247cricket.live/promotions",
     siteName: "RAMJI247",
     images: [
       {

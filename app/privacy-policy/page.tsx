@@ -17,7 +17,7 @@ export default function PrivacyPolicyPage() {
         <section className="bg-neutral-900/60 p-6 rounded-xl border border-neutral-800 space-y-2">
           <h2 className="text-base font-bold text-white">1. Information We Collect</h2>
           <p>
-            {config.name} (https://ramji247cricket.live) operates as an informational sports and exchange guide. We do not collect payment credentials, banking passwords, or sensitive personal data directly through web forms on this server. Standard technical logs (browser type, anonymized page views, and performance telemetry) may be processed to maintain site reliability.
+            {config.name} (https://www.ramji247cricket.live) operates as an informational sports and exchange guide. We do not collect payment credentials, banking passwords, or sensitive personal data directly through web forms on this server. Standard technical logs (browser type, anonymized page views, and performance telemetry) may be processed to maintain site reliability.
           </p>
         </section>
 

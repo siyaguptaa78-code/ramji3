@@ -12,7 +12,7 @@ import {
 const config = SITE_CONFIGS.ramji3;
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://ramji247cricket.live'),
+  metadataBase: new URL('https://www.ramji247cricket.live'),
   title: {
     default: "RAMJI247 | Live Cricket Odds & In-Play Exchange Guide",
     template: "%s | RAMJI247",

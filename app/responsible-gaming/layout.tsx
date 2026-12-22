@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   description: "Practical tools and strict guidelines for balanced and mindful in-play participation on RAMJI247 Live.",
   keywords: ["responsible in-play gaming","match timeout limit","RAMJI247 safe play"],
   alternates: {
-    canonical: "https://ramji247cricket.live/responsible-gaming",
+    canonical: "https://www.ramji247cricket.live/responsible-gaming",
   },
   openGraph: {
     title: "Responsible Gaming & Safe In-Play Guidelines | RAMJI247",
     description: "Practical tools and strict guidelines for balanced and mindful in-play participation on RAMJI247 Live.",
-    url: "https://ramji247cricket.live/responsible-gaming",
+    url: "https://www.ramji247cricket.live/responsible-gaming",
     siteName: "RAMJI247",
     images: [
       {

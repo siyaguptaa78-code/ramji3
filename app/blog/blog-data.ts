@@ -22,6 +22,316 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'new-zealand-adelaide-win-wtc-standings-india-december-2026',
+    title: "New Zealand’s Adelaide Win Pushes Australia to Third in WTC Table: Where India Stand",
+    shortTitle: "New Zealand’s Adelaide Win Pushes Australia to Third...",
+    metaTitle: "WTC Standings: New Zealand Move to Second After Adelaide Win",
+    metaDescription: "New Zealand beat Australia by 77 runs in Adelaide and moved to second in the 2025–27 World Test Championship standings.",
+    category: "World Test Championship",
+    readTime: '3 Min Read',
+    publishedDate: "21 December 2026",
+    isoDate: "2026-12-21T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-21-1.webp',
+    heroImageAlt: "Floodlit cricket stadium with a full crowd",
+    heroImageCaption: "Illustrative visual generated for this article — not a documentary photograph.",
+    heroImageWidth: 297,
+    heroImageHeight: 280,
+    summary: "New Zealand beat Australia by 77 runs in Adelaide and moved to second in the 2025–27 World Test Championship standings.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "the-result-in-adelaide", label: "The result in Adelaide" },
+      { id: "what-changed-in-the-table", label: "What changed in the table" },
+      { id: "why-one-test-can-matter-so-much", label: "Why one Test can matter so much" },
+      { id: "india-s-position", label: "India’s position" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>The World Test Championship table changed again after New Zealand produced a 77-run win over Australia at Adelaide Oval on December 21. The result lifted New Zealand above Australia and into second place in the 2025–27 standings.</p>
+      <h2 id="the-result-in-adelaide">The result in Adelaide</h2>
+      <p>New Zealand defended a target of 351 and dismissed Australia for 273. The victory gave the visitors a 1–0 lead in the four-Test series and ended a long wait for a Test win in Australia.</p>
+      <h2 id="what-changed-in-the-table">What changed in the table</h2>
+      <p>The ICC reported New Zealand on 63.33 per cent of points in second place, with Australia on 63.22 per cent in third. South Africa remained ahead of them, while India were still in the wider qualification picture.</p>
+      <h2 id="why-one-test-can-matter-so-much">Why one Test can matter so much</h2>
+      <p>The WTC uses points percentage because teams play different numbers of matches. A single result can shift the order, especially when the leading sides are close. That is why draws, wins and missed opportunities all matter.</p>
+      <h2 id="india-s-position">India’s position</h2>
+      <p>India’s path depends on its own results and outcomes elsewhere. Avoid saying a team is qualified or eliminated unless the ICC table and remaining fixtures make that mathematically certain. The standings can change quickly.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>New Zealand beat Australia by 77 runs in Adelaide.</li>
+        <li>New Zealand moved to second on 63.33 per cent; Australia dropped to third on 63.22 per cent.</li>
+        <li>South Africa remained top in the ICC update.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ICC — Updated WTC standings after New Zealand victory: <a href="https://www.icc-cricket.com/tournaments/world-test-championship/news/big-changes-on-wtc27-standings-after-new-zealand-test-victory" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.icc-cricket.com</a></li>
+        <li>Reuters — New Zealand beat Australia by 77 runs: <a href="https://www.reuters.com/sports/cricket/late-fisher-wickets-raise-new-zealands-victory-hopes-second-australia-test-2026-12-21/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'india-u19-women-retain-asia-cup-2026-65-run-win',
+    title: "India U19 Women Retain Asia Cup After 65- Run Win: The Young Players Who Made the Difference",
+    shortTitle: "India U19 Women Retain Asia Cup After 65- Run Win:...",
+    metaTitle: "India U19 Women Retain Asia Cup with 65-Run Win",
+    metaDescription: "India U19 women beat Sri Lanka by 65 runs in Dubai to retain the Women’s U19 Asia Cup. Ira Jadhav, Deeya Yadav and Nidhi Mahto starred.",
+    category: "Women’S Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "21 December 2026",
+    isoDate: "2026-12-21T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-21-2.webp',
+    heroImageAlt: "India women’s cricket players celebrating a tournament victory",
+    heroImageCaption: "Illustrative visual generated for this article — not a documentary photograph.",
+    heroImageWidth: 297,
+    heroImageHeight: 285,
+    summary: "India U19 women beat Sri Lanka by 65 runs in Dubai to retain the Women’s U19 Asia Cup. Ira Jadhav, Deeya Yadav and Nidhi Mahto starred.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "how-the-final-was-won", label: "How the final was won" },
+      { id: "the-bowling-response", label: "The bowling response" },
+      { id: "why-this-title-matters", label: "Why this title matters" },
+      { id: "a-note-on-the-presentation-story", label: "A note on the presentation story" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>India’s next generation of women cricketers has delivered another big result. The Under-19 team defeated Sri Lanka by 65 runs in Dubai on December 20 to retain the Women’s U19 Asia Cup, completing another unbeaten title campaign.</p>
+      <h2 id="how-the-final-was-won">How the final was won</h2>
+      <p>India posted 172 for 4 in 20 overs. Ira Jadhav led the scoring with 50, Deeya Yadav added 40 and Nidhi Mahto finished strongly with an unbeaten 34. Sri Lanka were restricted to 107 for 9 in reply.</p>
+      <h2 id="the-bowling-response">The bowling response</h2>
+      <p>India kept taking wickets and never allowed Sri Lanka to build a match-changing partnership. Uma Kashvi and Maitri Maniar took two wickets each, helping India close out a convincing final.</p>
+      <h2 id="why-this-title-matters">Why this title matters</h2>
+      <p>Youth tournaments are important because they show how well a country is building its next group of senior players. Performances under pressure, not just one big score, help coaches identify players who can progress to higher levels.</p>
+      <h2 id="a-note-on-the-presentation-story">A note on the presentation story</h2>
+      <p>The trophy presentation also attracted attention after reports that the Indian players did not accept the trophy from ACC president Mohsin Naqvi. Keep the match result separate from the presentation controversy when reporting the sporting achievement.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>India won the final by 65 runs.</li>
+        <li>India scored 172/4; Sri Lanka finished on 107/9.</li>
+        <li>Ira Jadhav scored 50, Deeya Yadav 40 and Nidhi Mahto 34 not out.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>The Indian Express — India defeat Sri Lanka to retain the title: <a href="https://indianexpress.com/article/sports/cricket/india-defeat-sri-lanka-retain-womens-u19-asia-cup-title-11013890/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indianexpress.com</a></li>
+        <li>Cricbuzz — Final report and match details: <a href="https://www.cricbuzz.com/cricket-news/141372/india-u19-women-refuse-trophy-from-naqvi-after-winning-asia-cup-cricbuzzcom" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.cricbuzz.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'wasim-akram-india-pakistan-u19-sportsmanship-bridge-building',
+    title: "Wasim Akram’s Message to Young Cricketers: Rivalry Should Never Outgrow Respect",
+    shortTitle: "Wasim Akram’s Message to Young Cricketers: Rivalry...",
+    metaTitle: "Wasim Akram’s Message to Young Cricketers: Rivalry Should Never Outgrow Respect",
+    metaDescription: "After the U-19 Asia Cup final controversy, Wasim Akram urged young players and coaches to keep celebrations respectful and use sport to build bridges.",
+    category: "Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "19 December 2026",
+    isoDate: "2026-12-19T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-19-3.webp',
+    heroImageAlt: "Wasim Akram’s Message to Young Cricketers: Rivalry Should Never Outgrow Respect",
+    heroImageCaption: "Topic-specific editorial illustration created for this article.",
+    heroImageWidth: 1200,
+    heroImageHeight: 520,
+    summary: "After the U-19 Asia Cup final controversy, Wasim Akram urged young players and coaches to keep celebrations respectful and use sport to build bridges.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-the-discussion-started", label: "Why the discussion started" },
+      { id: "akram-s-message", label: "Akram’s message" },
+      { id: "a-rivalry-with-a-long-memory", label: "A rivalry with a long memory" },
+      { id: "the-lesson-beyond-the-score", label: "The lesson beyond the score" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>India-Pakistan cricket will always carry emotion. But Wasim Akram believes the next generation must learn where competition ends and respect begins.</p>
+      <h2 id="why-the-discussion-started">Why the discussion started</h2>
+      <p>The debate followed the celebrations and exchanges after India’s one-wicket win over Pakistan in the Under-19 Asia Cup final in Oman. The result was dramatic, but the reaction became a talking point too.</p>
+      <h2 id="akram-s-message">Akram’s message</h2>
+      <p>The former Pakistan captain urged coaches and team managers to guide young players and discourage hostility.</p>
+      <p>His central point was simple: sportsmen should build bridges rather than deepen divisions.</p>
+      <h2 id="a-rivalry-with-a-long-memory">A rivalry with a long memory</h2>
+      <p>India-Pakistan matches attract huge attention because of their history and intensity. That makes player behaviour more visible, especially when the spotlight is on junior teams still learning how to handle pressure.</p>
+      <h2 id="the-lesson-beyond-the-score">The lesson beyond the score</h2>
+      <p>Winning matters. Celebrating matters too. But how players treat opponents after a close contest can shape the culture of the sport. Coaches have a role in teaching that balance early.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>Akram spoke after the U-19 Asia Cup final controversy.</li>
+        <li>He urged coaches to guide young players toward respectful celebrations.</li>
+        <li>The message focused on sportsmanship, not reducing competitive spirit.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Times of India: <a href="https://timesofindia.indiatimes.com/sports/cricket/news/we-are-sportsmen-we-have-to-build-bridges-wasim-akram-on-india-pakistan-hostility/articleshow/136867120.cms" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">timesofindia.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'india-sri-lanka-third-odi-ahmedabad-decider-2026',
+    title: "India vs Sri Lanka: Ahmedabad Decider Puts Bowling Plans Under the Spotlight",
+    shortTitle: "India vs Sri Lanka: Ahmedabad Decider Puts Bowling...",
+    metaTitle: "India vs Sri Lanka: Ahmedabad Decider Puts Bowling Plans Under the Spotlight",
+    metaDescription: "India and Sri Lanka entered the Ahmedabad third ODI level at 1-1. Dew, middle-over control and the toss were central talking points in the series decider.",
+    category: "Cricket",
+    readTime: '3 Min Read',
+    publishedDate: "19 December 2026",
+    isoDate: "2026-12-19T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-19-4.webp',
+    heroImageAlt: "India vs Sri Lanka: Ahmedabad Decider Puts Bowling Plans Under the Spotlight",
+    heroImageCaption: "Topic-specific editorial illustration created for this article.",
+    heroImageWidth: 1200,
+    heroImageHeight: 520,
+    summary: "India and Sri Lanka entered the Ahmedabad third ODI level at 1-1. Dew, middle-over control and the toss were central talking points in the series decider.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "the-series-has-swung-both-ways", label: "The series has swung both ways" },
+      { id: "india-choose-to-bowl", label: "India choose to bowl" },
+      { id: "the-tactical-question-middle-overs", label: "The tactical question: middle overs" },
+      { id: "what-decides-a-series-like-this", label: "What decides a series like this?" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>One match. One trophy. No room for a slow start. India and Sri Lanka arrived in Ahmedabad for the third ODI with the series locked at 1-1, setting up a proper decider at the Narendra Modi Stadium.</p>
+      <h2 id="the-series-has-swung-both-ways">The series has swung both ways</h2>
+      <p>Sri Lanka took the opening ODI after chasing 341, then India responded with a commanding 96-run win in Bengaluru. The contrast made the final game especially important for both teams.</p>
+      <h2 id="india-choose-to-bowl">India choose to bowl</h2>
+      <p>India captain Shubman Gill won the toss and elected to field first. India kept an unchanged XI, while Sri Lanka brought Kamindu Mendis in for Avishka Fernando.</p>
+      <h2 id="the-tactical-question-middle-overs">The tactical question: middle overs</h2>
+      <p>India’s bowling coach Morne Morkel highlighted the small margin for error created by dew, small boundaries and aggressive batting. India needed to manage the middle overs better and avoid allowing Sri Lanka to build a late surge.</p>
+      <h2 id="what-decides-a-series-like-this">What decides a series like this?</h2>
+      <p>The decider is not only about star names. It is about executing plans under pressure: taking wickets before the final overs, protecting boundary options and keeping the chase manageable if the pitch gets better under lights.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>The three-match series was level at 1-1 before the decider.</li>
+        <li>India won the toss and chose to bowl first.</li>
+        <li>India made no changes; Sri Lanka brought in Kamindu Mendis.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Zee News: <a href="https://english.zeenews.com/sports/cricket/article-3rd-odi-india-win-toss-opt-to-bowl-first-against-sri-lanka-kamindu-replaces-avishka-3165223" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">english.zeenews.com</a></li>
+        <li>IANS Live: <a href="https://ianslive.in/category/Sports%2F1" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">ianslive.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'mohammed-siraj-three-wickets-india-sri-lanka-2nd-odi-2026',
+    title: "Siraj Answers the Call: Three Wickets Put His ODI Role Back in Focus",
+    shortTitle: "Siraj Answers the Call: Three Wickets Put His ODI...",
+    metaTitle: "Siraj Answers the Call: Three Wickets Put His ODI Role Back in Focus",
+    metaDescription: "Mohammed Siraj took three wickets on his return to India’s ODI XI against Sri Lanka, strengthening his case in the team’s pace-bowling plans.",
+    category: "Bowling",
+    readTime: '3 Min Read',
+    publishedDate: "18 December 2026",
+    isoDate: "2026-12-18T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-18-5.webp',
+    heroImageAlt: "Siraj Answers the Call: Three Wickets Put His ODI Role Back in Focus",
+    heroImageCaption: "Illustrative cricket batting photograph; not an image of Mohammed Siraj or the second ODI.",
+    heroImageWidth: 680,
+    heroImageHeight: 382,
+    summary: "Mohammed Siraj took three wickets on his return to India’s ODI XI against Sri Lanka, strengthening his case in the team’s pace-bowling plans.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-it-matters", label: "Why It Matters" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>A place in the XI is never guaranteed. Mohammed Siraj used his opportunity in Bengaluru to deliver a timely reminder of what he can bring to India’s ODI attack.</p>
+      <p>Siraj returned to the side for the second ODI after missing the opening match. He made an impact with three wickets as India defeated Sri Lanka by 96 runs and levelled the series.</p>
+      <p>The performance mattered because India had entered the match needing a sharper bowling display. Sri Lanka had chased down 341 in the opener, so the response had to be about more than adding runs to the scoreboard.</p>
+      <p>Siraj’s ability to attack with the new ball and return for important spells gives the team another option. India’s bowling coach Sairaj Bahutule has also indicated that Siraj remains in contention as the team looks ahead to its longer-term ODI plans.</p>
+      <p>One strong outing does not settle selection questions, but it does strengthen the conversation. Consistency, fitness and performance in different conditions will decide how the pace attack takes shape over the coming months.</p>
+      <h2 id="why-it-matters">Why It Matters</h2>
+      <p>India need bowlers who can deliver in different phases. Siraj’s latest performance gives the management another positive data point as it continues building towards the 2027 ODI World Cup.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>Siraj returned for the second ODI</li>
+        <li>He claimed three wickets in Bengaluru</li>
+        <li>India won by 96 runs and levelled the series</li>
+        <li>His World Cup prospects remain a selection discussion, not a confirmed decision</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Indian Express on Siraj’s return: <a href="https://indianexpress.com/section/sports/cricket/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indianexpress.com</a></li>
+        <li>Reuters match report: <a href="https://www.reuters.com/sports/cricket/rohit-runs-riot-against-sri-lanka-india-roar-back-level-series-2026-12-16/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'india-spin-bowling-jadeja-kuldeep-sri-lanka-odi-decider-2026',
+    title: "India’s Spin Questions Need Answers Before the Sri Lanka Decider",
+    shortTitle: "India’s Spin Questions Need Answers Before the Sri...",
+    metaTitle: "India’s Spin Questions Need Answers Before the Sri Lanka Decider",
+    metaDescription: "India’s spin options face scrutiny ahead of the third ODI against Sri Lanka, with Jadeja and Kuldeep under pressure to influence the decider.",
+    category: "Team India",
+    readTime: '3 Min Read',
+    publishedDate: "18 December 2026",
+    isoDate: "2026-12-18T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-18-6.webp',
+    heroImageAlt: "India’s Spin Questions Need Answers Before the Sri Lanka Decider",
+    heroImageCaption: "A red cricket ball photographed in Bengaluru; illustrative image for India’s bowling analysis.",
+    heroImageWidth: 1200,
+    heroImageHeight: 903,
+    summary: "India’s spin options face scrutiny ahead of the third ODI against Sri Lanka, with Jadeja and Kuldeep under pressure to influence the decider.",
+    tableOfContents: [
+      { id: "overview", label: "Overview" },
+      { id: "why-it-matters", label: "Why It Matters" },
+      { id: "quick-takeaways", label: "Quick Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="overview">Overview</h2>
+      <p>India have levelled the series, but the bowling conversation is not finished. Ahead of the final ODI, the team’s spin options are under the spotlight after Sri Lanka showed they can build momentum in the middle overs.</p>
+      <p>Ravindra Jadeja and Kuldeep Yadav are experienced options, yet the current series has raised questions about how effectively India can slow the scoring when the pitch offers limited assistance. The challenge is not only taking wickets; it is controlling the tempo between the powerplay and the death overs.</p>
+      <p>Sri Lanka’s recovery in Bengaluru showed why that phase matters. Dunith Wellalage and Wanindu Hasaranga added a substantial partnership after the visitors had lost wickets, bringing the chase back into the contest before India closed it out.</p>
+      <p>India’s fast bowlers have also carried responsibility. Mohammed Siraj took three wickets in the second ODI, while Jasprit Bumrah and other seam options contributed to the breakthrough effort. But a balanced attack needs both pace and spin to work together.</p>
+      <p>The Ahmedabad decider is a chance for India to show better control through the middle. Smarter lengths, sharper field settings and partnerships between bowlers may matter as much as raw pace.</p>
+      <h2 id="why-it-matters">Why It Matters</h2>
+      <p>The focus is not to single out one bowler. India need a collective plan that limits partnerships and creates pressure before the final overs.</p>
+      <h2 id="quick-takeaways">Quick Takeaways</h2>
+      <ul>
+        <li>Series level at 1-1</li>
+        <li>Sri Lanka’s middle-order recovery exposed a pressure phase</li>
+        <li>India need spin and pace to operate as one unit</li>
+        <li>Third ODI: Ahmedabad, December 19</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Indian Express cricket analysis: <a href="https://indianexpress.com/section/sports/cricket/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indianexpress.com</a></li>
+        <li>Reuters second ODI report: <a href="https://www.reuters.com/sports/cricket/rohit-runs-riot-against-sri-lanka-india-roar-back-level-series-2026-12-16/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'india-u19-women-unbeaten-group-stage-thailand-asia-cup-2026',
     title: "India U19 Women Finish Group Stage Unbeaten After 104-Run Win Over Thailand",
     shortTitle: "India U19 Women Finish Group Stage Unbeaten After 104-Run",

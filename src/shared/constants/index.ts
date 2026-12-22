@@ -37,7 +37,7 @@ export const SITE_CONFIGS: Record<string, SiteConfig> = {
     brandNumber: '3',
     tagline: 'Live Cricket Odds, Real-Time Ball-by-Ball Match Updates & In-Play Exchange',
     description: 'Follow live cricket match updates, ball-by-ball in-play exchange guides, international tournament news, fixture schedules, and 24/7 support on RAMJI247 Live.',
-    domain: 'https://ramji247cricket.live',
+    domain: 'https://www.ramji247cricket.live',
     whatsappNumber: WHATSAPP_NUMBER,
     whatsappUrl: WHATSAPP_LINK,
     defaultWhatsAppMessage: 'Hello RAMJI247 Team, please provide me with an Instant ID and active bonus information.',

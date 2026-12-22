@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   description: 'Read the official RAMJI247 Privacy Policy covering data encryption, user confidentiality, cookie transparency, and 18+ compliance standards.',
   keywords: ['RAMJI247 privacy policy', 'sports platform data protection', 'user privacy'],
   alternates: {
-    canonical: 'https://ramji247cricket.live/privacy-policy',
+    canonical: 'https://www.ramji247cricket.live/privacy-policy',
   },
   openGraph: {
     title: 'Privacy Policy | RAMJI247',
     description: 'Read the official RAMJI247 Privacy Policy covering data encryption, user confidentiality, and 18+ compliance standards.',
-    url: 'https://ramji247cricket.live/privacy-policy',
+    url: 'https://www.ramji247cricket.live/privacy-policy',
     siteName: 'RAMJI247',
     images: [
       {

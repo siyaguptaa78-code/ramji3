@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   description: "Fast-paced live casino action, Spribe Aviator, and premium live card tables on RAMJI247 Live.",
   keywords: ["live casino live odds","aviator crash live","instant casino id"],
   alternates: {
-    canonical: "https://ramji247cricket.live/casino",
+    canonical: "https://www.ramji247cricket.live/casino",
   },
   openGraph: {
     title: "Live Casino & Crash Aviator Lounge | RAMJI247",
     description: "Fast-paced live casino action, Spribe Aviator, and premium live card tables on RAMJI247 Live.",
-    url: "https://ramji247cricket.live/casino",
+    url: "https://www.ramji247cricket.live/casino",
     siteName: "RAMJI247",
     images: [
       {

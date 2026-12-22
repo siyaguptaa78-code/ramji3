@@ -5,12 +5,12 @@ export const metadata: Metadata = {
   description: "Track real-time ball-by-ball odds and live match sessions across all international and domestic cricket tournaments.",
   keywords: ["live in-play odds","cricket match session rates","live cricket trading"],
   alternates: {
-    canonical: "https://ramji247cricket.live/sports",
+    canonical: "https://www.ramji247cricket.live/sports",
   },
   openGraph: {
     title: "Live In-Play Cricket & Sports Match Odds | RAMJI247",
     description: "Track real-time ball-by-ball odds and live match sessions across all international and domestic cricket tournaments.",
-    url: "https://ramji247cricket.live/sports",
+    url: "https://www.ramji247cricket.live/sports",
     siteName: "RAMJI247",
     images: [
       {
