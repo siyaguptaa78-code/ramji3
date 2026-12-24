@@ -22,6 +22,191 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'varun-chakravarthy-2027-odi-world-cup-comeback',
+    title: "Varun Chakravarthy Targets India’s 2027 ODI World Cup Squad After Injury-Hit Year",
+    shortTitle: "Varun Chakravarthy Targets India’s 2027 ODI World...",
+    metaTitle: "Varun Chakravarthy Targets 2027 ODI World Cup After Injury Setbacks",
+    metaDescription: "Varun Chakravarthy wants to earn an India place for the 2027 ODI World Cup after injuries disrupted his 2026 season. Here is his comeback plan.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "23 December 2026",
+    isoDate: "2026-12-23T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-23-1.webp',
+    heroImageAlt: "Indian spin bowler practising his delivery on a cricket training ground",
+    heroImageCaption: "Editorial illustration of an Indian spin bowler delivering the ball during practice. It is not a photograph of Varun Chakravarthy. event.",
+    heroImageWidth: 1200,
+    heroImageHeight: 900,
+    summary: "Varun Chakravarthy wants to earn an India place for the 2027 ODI World Cup after injuries disrupted his 2026 season. Here is his comeback plan.",
+    tableOfContents: [
+      { id: "a-difficult-year-followed-by-a-clear-tar", label: "A difficult year, followed by a clear target" },
+      { id: "why-domestic-50-over-cricket-matters", label: "Why domestic 50-over cricket matters" },
+      { id: "the-road-to-the-world-cup", label: "The road to the World Cup" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-difficult-year-followed-by-a-clear-tar">A difficult year, followed by a clear target</h2>
+      <p>Varun Chakravarthy wants to turn a frustrating injury-hit year into an opportunity. The India spinner has said he hopes to earn a place in the squad for the 2027 Men’s ODI World Cup, which will be held in South Africa, Zimbabwe and Namibia.</p>
+      <p>His 2026 season was interrupted by several setbacks, including a fractured foot during the IPL, a hamstring concern and a cut to his hand during domestic cricket. The repeated interruptions made it difficult to build a steady run of matches.</p>
+      <h2 id="why-domestic-50-over-cricket-matters">Why domestic 50-over cricket matters</h2>
+      <p>Chakravarthy has been playing domestic cricket, including the Vijay Hazare Trophy, to get used to the demands of the 50-over format. He has featured only four times for India in ODIs, so consistent performances in the format could help strengthen his case.</p>
+      <p>He returned to action with a controlled spell of 1/20 in India’s opening T20I against Sri Lanka in Rajkot. That outing was encouraging, but ODI selection will depend on the role India want from their spin options and the competition for places.</p>
+      <h2 id="the-road-to-the-world-cup">The road to the World Cup</h2>
+      <p>Chakravarthy’s strength is his ability to bowl in different phases, including the Powerplay and the closing overs.</p>
+      <p>That flexibility could be useful in a World Cup campaign, but he will need to stay fit and deliver over a sustained period.</p>
+      <p>For now, the focus is on building workload safely and letting performances speak. A World Cup place is an ambition, not a guarantee, and the coming domestic matches will be an important part of his push.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Varun Chakravarthy has set his sights on the 2027 ODI World Cup.</li>
+        <li>A fractured foot, hamstring issue and hand injury disrupted his 2026 season.</li>
+        <li>He has returned to action and took 1/20 in the first T20I against Sri Lanka.</li>
+        <li>He is using Vijay Hazare Trophy cricket to build 50-over match fitness.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ICC, 23 Dec 2026: <a href="https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/india-spinner-reveals-cwc27-goal-after-frustrating-period" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.icc-cricket.com</a></li>
+        <li>The Indian Express, 23 Dec 2026: <a href="https://indianexpress.com/article/sports/cricket/varun-chakaravarthy-aspires-2027-odi-world-cup-india-team-11018122/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'india-zimbabwe-odi-2027-squad-shreyas-iyer-captain',
+    title: "Shreyas Iyer to Captain India Against Zimbabwe: Squad, Dates and Key Takeaways",
+    shortTitle: "Shreyas Iyer to Captain India Against Zimbabwe:...",
+    metaTitle: "India vs Zimbabwe ODI 2027: Shreyas Iyer Leads 15-Member Squad",
+    metaDescription: "India have named Shreyas Iyer captain and Ishan Kishan vice-captain for the January 2027 Zimbabwe ODI series. Check the squad, dates and venues.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "23 December 2026",
+    isoDate: "2026-12-23T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-23-2.webp',
+    heroImageAlt: "Indian cricket player in blue kit standing at a floodlit cricket stadium",
+    heroImageCaption: "Editorial illustration of an Indian men’s cricket player in blue kit at a stadium. It is not a photograph of the announced squad. event.",
+    heroImageWidth: 1200,
+    heroImageHeight: 900,
+    summary: "India have named Shreyas Iyer captain and Ishan Kishan vice-captain for the January 2027 Zimbabwe ODI series. Check the squad, dates and venues.",
+    tableOfContents: [
+      { id: "the-squad-announcement", label: "The squad announcement" },
+      { id: "where-and-when-india-play", label: "Where and when India play" },
+      { id: "what-to-watch-in-the-series", label: "What to watch in the series" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-squad-announcement">The squad announcement</h2>
+      <p>The BCCI has confirmed India’s squad for the three-match Muthoot FinCorp ODI series against Zimbabwe in January 2027. Shreyas Iyer will lead the side, while Ishan Kishan has been named vice-captain and wicketkeeper.</p>
+      <p>The 15-player squad also includes Virat Kohli, Rohit Sharma, Ruturaj Gaikwad, Tilak Varma, Axar Patel, Nitish Kumar Reddy, Arshdeep Singh, Mohammed Siraj and Kuldeep Yadav, among others.</p>
+      <h2 id="where-and-when-india-play">Where and when India play</h2>
+      <p>The opening ODI is scheduled for Kolkata on 3 January, followed by the second match in Hyderabad on 6 January.</p>
+      <p>The series will conclude in Mumbai on 9 January, with all three matches listed for a 2:00 PM start.</p>
+      <p>The BCCI has also specified that Harsh Dubey and Anshul Kamboj will replace Kuldeep Yadav and Mohammed Siraj for the third ODI as those two players join India’s preparatory camp for the Border-Gavaskar Trophy.</p>
+      <h2 id="what-to-watch-in-the-series">What to watch in the series</h2>
+      <p>Iyer’s captaincy is the headline, but the series also gives India a chance to assess combinations and depth in the 50-over format. Kishan’s deputy role adds responsibility, while the presence of senior batters offers experience around the middle order.</p>
+      <p>Selection for one series does not settle the longer-term World Cup picture. Performances, fitness and role clarity over the next few months will matter as India build towards the 2027 ODI World Cup.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Shreyas Iyer will captain India in the three-match ODI series against Zimbabwe.</li>
+        <li>Ishan Kishan has been named vice-captain and wicketkeeper.</li>
+        <li>Virat Kohli, Rohit Sharma, Axar Patel and Kuldeep Yadav are in the squad.</li>
+        <li>The matches are scheduled for 3, 6 and 9 January 2027.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BCCI official announcement, 23 Dec 2026: <a href="https://www.bcci.tv/news/article/indias-squad-for-zimbabwe-odi-series-is-announced" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.bcci.tv</a></li>
+        <li>ICC, 23 Dec 2026: <a href="https://www.icc-cricket.com/news/india-announce-strong-squad-for-home-zimbabwe-odi-series" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.icc-cricket.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'india-women-south-africa-third-odi-preview-2026',
+    title: "India Women Chase a Clean Sweep Against South Africa in the Final ODI",
+    shortTitle: "India Women Chase a Clean Sweep Against South Africa...",
+    metaTitle: "India Women Chase a Clean Sweep Against South Africa in the",
+    metaDescription: "India Women have already secured the ODI series 2-0 against South Africa. The final match in Bloemfontein offers a chance to complete a clean sweep.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "22 December 2026",
+    isoDate: "2026-12-22T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-22-3.webp',
+    heroImageAlt: "Women's cricket teams in blue and green celebrating on the field",
+    heroImageCaption: "Women's cricket teams in blue and green celebrating on the field; illustrative scene, not a photograph of the teams or match.",
+    heroImageWidth: 345,
+    heroImageHeight: 433,
+    summary: "India Women have already secured the ODI series 2-0 against South Africa. The final match in Bloemfontein offers a chance to complete a clean sweep.",
+    tableOfContents: [
+      { id: "match-story-overview", label: "Match & Story Overview" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="match-story-overview">Match &amp; Story Overview</h2>
+      <p>India Women enter the third and final ODI against South Africa with the series already secured. The visitors have taken an unassailable 2-0 lead after winning the first two matches, including an 80-run victory in the opener.</p>
+      <p>The final game in Bloemfontein is about more than the trophy result. It gives India a chance to finish the ODI leg with confidence and continue building consistency. South Africa, meanwhile, have an opportunity to respond in front of home supporters.</p>
+      <p>Captain Smriti Mandhana and the team management can use the final match to review combinations and understand which players are ready for different roles. That does not mean making changes for the sake of it; selection should still reflect conditions and team balance.</p>
+      <p>Strong performances from the middle order and lower order can be especially useful in close contests, where the final 10 overs often decide whether a total is competitive. Bowlers will need to vary pace and lengths, while batters should avoid giving away wickets after getting set.</p>
+      <p>Fielding remains another area where small moments matter. A few saved runs or a direct hit can change momentum, particularly when one side is trying to regain confidence after losing the series.</p>
+      <p>India have done the hardest part by winning the first two matches. Completing a 3-0 result would underline their control of the series, while a South African win would give the hosts something positive to take forward.</p>
+      <p>Either way, the final ODI is a useful test of how both sides respond when the series situation is already defined.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Akashvani News: <a href="https://newsonair.gov.in/category/sports/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">newsonair.gov.in</a></li>
+        <li>BCCI official match centre: <a href="https://www.bcci.tv/matches/242330/More/match-details" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.bcci.tv</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'india-vs-sri-lanka-1st-t20i-rajkot-preview-2026',
+    title: "India vs Sri Lanka 1st T20I: Rajkot Opens a New Chapter for India's T20 Combination",
+    shortTitle: "India vs Sri Lanka 1st T20I: Rajkot Opens a New...",
+    metaTitle: "India vs Sri Lanka 1st T20I: Rajkot Opens a New Chapter for",
+    metaDescription: "India begin their T20I series against Sri Lanka in Rajkot after a 2-1 ODI series win. Vaibhav Sooryavanshi's possible home debut is a major talking point.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "22 December 2026",
+    isoDate: "2026-12-22T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-22-4.webp',
+    heroImageAlt: "India and Sri Lanka cricket teams meeting on a stadium field",
+    heroImageCaption: "India and Sri Lanka cricket teams meeting on a stadium field; illustrative scene, not an official team or match photograph.",
+    heroImageWidth: 345,
+    heroImageHeight: 434,
+    summary: "India begin their T20I series against Sri Lanka in Rajkot after a 2-1 ODI series win. Vaibhav Sooryavanshi's possible home debut is a major talking point.",
+    tableOfContents: [
+      { id: "match-story-overview", label: "Match & Story Overview" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="match-story-overview">Match &amp; Story Overview</h2>
+      <p>India begin a three-match T20 International series against Sri Lanka in Rajkot on December 22. The opening match is scheduled for 7 pm IST, with India arriving after winning the preceding ODI series 2-1.</p>
+      <p>The shorter format brings a different set of questions. Team combinations, powerplay intent and bowling options will all come under focus as India look to build rhythm. Success in one format does not automatically carry over to another.</p>
+      <p>Teenage batter Vaibhav Sooryavanshi is one of the biggest talking points. Reports ahead of the match indicate he could get an opportunity at the top of the order, which would give him a chance to make his first international appearance on home soil. Selection should only be treated as confirmed once the official playing XI is announced.</p>
+      <p>Captain Shreyas Iyer will be looking for a settled combination. The series offers an opportunity to assess batting roles and understand how the middle order can respond if early wickets fall. India also need enough bowling options to adapt when conditions change.</p>
+      <p>Sri Lanka will look to challenge India with disciplined bowling and smart use of experienced players. The visitors can make the contest competitive if they control the powerplay and avoid giving away easy boundaries at the death.</p>
+      <p>Short series often turn on small moments: a sharp fielding effort, a useful cameo or a well-timed bowling change. The first six overs and the way both sides handle pressure will offer early clues about their plans.</p>
+      <p>India have momentum from the ODIs, but T20 cricket resets the contest. The opening match is a chance to test combinations rather than assume that results in another format will repeat themselves.</p>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Akashvani News: <a href="https://newsonair.gov.in/category/sports/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">newsonair.gov.in</a></li>
+        <li>BCCI match centre: <a href="https://www.bcci.tv/matches/242330/More/match-details" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.bcci.tv</a></li>
+        <li>The Indian Express: <a href="https://indianexpress.com/article/sports/cricket/india-vs-sri-lanka-1st-t20i-live-streaming-where-to-watch-ind-vs-sl-today-match-live-telecast-11015876/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">indianexpress.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'new-zealand-adelaide-win-wtc-standings-india-december-2026',
     title: "New Zealand’s Adelaide Win Pushes Australia to Third in WTC Table: Where India Stand",
     shortTitle: "New Zealand’s Adelaide Win Pushes Australia to Third...",
