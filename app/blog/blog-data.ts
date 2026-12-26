@@ -22,6 +22,114 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'kyle-jamieson-100-test-wickets-25-matches',
+    title: "Kyle Jamieson Reaches 100 Test Wickets in Just 25 Matches",
+    shortTitle: "Kyle Jamieson Reaches 100 Test Wickets in Just 25...",
+    metaTitle: "Kyle Jamieson Takes 100 Test Wickets in 25 Matches, Matches Hadlee Record",
+    metaDescription: "Kyle Jamieson reached 100 Test wickets in his 25th match against Australia at the MCG, matching Richard Hadlee’s New Zealand record.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "26 December 2026",
+    isoDate: "2026-12-26T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-26-1.webp',
+    heroImageAlt: "Illustrative New Zealand fast bowler delivering a ball in a Test match",
+    heroImageCaption: "Editorial illustration of a fast bowler in a Test match; not an actual photograph of Kyle Jamieson.",
+    heroImageWidth: 355,
+    heroImageHeight: 443,
+    summary: "Kyle Jamieson reached 100 Test wickets in his 25th match against Australia at the MCG, matching Richard Hadlee’s New Zealand record.",
+    tableOfContents: [
+      { id: "story-visual", label: "Story visual" },
+      { id: "a-landmark-on-the-boxing-day-stage", label: "A landmark on the Boxing Day stage" },
+      { id: "new-zealand-s-bowlers-set-the-tone", label: "New Zealand’s bowlers set the tone" },
+      { id: "a-milestone-built-on-impact", label: "A milestone built on impact" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="story-visual">Story visual</h2>
+      <p>Editorial illustration of a fast bowler in a Test match; not an actual photograph of Kyle Jamieson.</p>
+      <h2 id="a-landmark-on-the-boxing-day-stage">A landmark on the Boxing Day stage</h2>
+      <p>Kyle Jamieson reached 100 Test wickets during the opening day of the Boxing Day Test against Australia at the Melbourne Cricket Ground. The New Zealand fast bowler achieved the milestone in his 25th Test, matching Sir Richard Hadlee as the quickest New Zealander to reach the mark.</p>
+      <p>Jamieson made an immediate impact in helpful conditions, taking two wickets as Australia were reduced to 81 for three. His dismissal of Travis Head brought the milestone on a day when rain repeatedly interrupted play.</p>
+      <h2 id="new-zealand-s-bowlers-set-the-tone">New Zealand’s bowlers set the tone</h2>
+      <p>Only 29 overs were possible from the scheduled 90 on the first day. Matt Henry also struck, while Australia’s top order struggled to settle against the movement and bounce offered by the Melbourne surface.</p>
+      <p>The match matters in the wider World Test Championship race. New Zealand entered the fixture ahead of Australia in the standings, while the hosts needed a strong result to keep their final hopes alive.</p>
+      <h2 id="a-milestone-built-on-impact">A milestone built on impact</h2>
+      <p>Jamieson’s height, bounce and ability to extract movement have made him a difficult bowler to face when conditions assist seam. Reaching 100 wickets in 25 Tests places him alongside one of New Zealand cricket’s most celebrated fast bowlers.</p>
+      <p>The milestone is personal, but the team’s priority remains the match. With weather already affecting the schedule, New Zealand will want to make the most of every available session and keep pressure on Australia.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Jamieson took his 100th Test wicket in his 25th match.</li>
+        <li>He matched Sir Richard Hadlee as the fastest New Zealander to reach 100 Test wickets.</li>
+        <li>Australia ended the rain-shortened opening day at 81/3 in Melbourne.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Use the original reporting below to verify facts and check for later updates before publishing.: <a href="https://www.icc-cricket.com/tournaments/world-test-championship/news/new-zealand-keep-australia-in-check-on-rainy-opening-day" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.icc-cricket.com</a></li>
+        <li>ICC – Official Boxing Day Test report: <a href="https://www.reuters.com/sports/cricket/new-zealand-win-toss-field-third-test-v-australia-2026-12-25/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.reuters.com</a></li>
+        <li>Reuters – Match report and milestone: <a href="https://www.skysports.com/cricket/news/13627453/kyle-jamieson-takes-100th-test-wicket-for-new-zealand-as-australia-reach-81-3-as-rain-affects-first-day-of-third-test" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.skysports.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'india-women-south-africa-t20i-series-december-2026',
+    title: "India Women Begin South Africa T20I Series After Dominant ODI Sweep",
+    shortTitle: "India Women Begin South Africa T20I Series After...",
+    metaTitle: "India Women vs South Africa T20I Series: Schedule, Squads and Key Battles",
+    metaDescription: "India Women begin a three-match T20I series against South Africa in Benoni on December 26 after completing a 3-0 ODI sweep.",
+    category: "Sports Current Affairs",
+    readTime: '3 Min Read',
+    publishedDate: "26 December 2026",
+    isoDate: "2026-12-26T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-26-2.webp',
+    heroImageAlt: "Illustrative Indian women’s cricket team in a pre-match huddle",
+    heroImageCaption: "Editorial illustration of a women’s cricket team preparing for a match; not a photograph from the Benoni fixture.",
+    heroImageWidth: 355,
+    heroImageHeight: 444,
+    summary: "India Women begin a three-match T20I series against South Africa in Benoni on December 26 after completing a 3-0 ODI sweep.",
+    tableOfContents: [
+      { id: "story-visual", label: "Story visual" },
+      { id: "a-new-format-a-different-challenge", label: "A new format, a different challenge" },
+      { id: "south-africa-will-want-a-stronger-respon", label: "South Africa will want a stronger response" },
+      { id: "a-useful-preparation-window", label: "A useful preparation window" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="story-visual">Story visual</h2>
+      <p>Editorial illustration of a women’s cricket team preparing for a match; not a photograph from the Benoni fixture.</p>
+      <h2 id="a-new-format-a-different-challenge">A new format, a different challenge</h2>
+      <p>India’s women begin their three-match T20I series against South Africa in Benoni on December 26, carrying confidence from a 3-0 ODI series sweep. But the shortest format presents a different challenge, with less time to recover after a poor over and more pressure on powerplay decisions.</p>
+      <p>Smriti Mandhana leads the side, while Shafali Verma is vice-captain. The squad also includes experienced names such as Harmanpreet Kaur, Jemimah Rodrigues, Deepti Sharma and Richa Ghosh.</p>
+      <h2 id="south-africa-will-want-a-stronger-respon">South Africa will want a stronger response</h2>
+      <p>The hosts will be keen to turn the contest around after the ODI results. Their recent T20I record against India gives them reason to believe the format can be more competitive, so the visitors should not assume the white-ball momentum will carry over automatically.</p>
+      <p>India’s bowling combinations and middle-order finishing will be worth watching. The series offers an opportunity to test different roles before the next major international assignment.</p>
+      <h2 id="a-useful-preparation-window">A useful preparation window</h2>
+      <p>The T20Is are more than a three-match contest. They give India a chance to evaluate batting depth, death-overs execution and the balance between specialist bowlers and all-rounders.</p>
+      <p>The remaining fixtures are scheduled for December 29 and 30 in Potchefstroom. A strong start in Benoni would help India build momentum, but the bigger measure will be whether the team can adapt quickly to South Africa’s conditions and tactics.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>The three-match T20I series begins in Benoni on December 26.</li>
+        <li>Smriti Mandhana leads India, with Shafali Verma named vice-captain.</li>
+        <li>The series is an important chance to test combinations ahead of the 2027 Women’s Champions Trophy.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Use the original reporting below to verify facts and check for later updates before publishing.: <a href="https://www.bcci.tv/news/article/indias-womens-squad-for-all-format-tour-of-south-africa-announced" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.bcci.tv</a></li>
+        <li>BCCI – Official South Africa tour schedule and squads: <a href="https://www.indiatoday.in/sports/cricket/story/india-women-vs-south-africa-women-t20i-series-squads-schedule-live-streaming-3068836-2026-12-26" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.indiatoday.in</a></li>
+        <li>India Today – T20I series preview: <a href="https://newsonair.gov.in/category/sports/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">newsonair.gov.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'varun-chakravarthy-2027-odi-world-cup-comeback',
     title: "Varun Chakravarthy Targets India’s 2027 ODI World Cup Squad After Injury-Hit Year",
     shortTitle: "Varun Chakravarthy Targets India’s 2027 ODI World...",
