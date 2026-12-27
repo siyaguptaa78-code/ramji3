@@ -22,6 +22,118 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'tilak-varma-2027-odi-world-cup-zimbabwe-series',
+    title: "Tilak Varma Has the 2027 World Cup in His Sights: Zimbabwe ODIs Become a Key Chance",
+    shortTitle: "Tilak Varma Has the 2027 World Cup in His Sights:...",
+    metaTitle: "Tilak Varma Targets 2027 ODI World Cup Place Ahead of Zimbabwe Series",
+    metaDescription: "Tilak Varma wants to earn a place in India’s 2027 ODI World Cup squad and sees the January Zimbabwe series as an important opportunity.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "27 December 2026",
+    isoDate: "2026-12-27T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-27-1.webp',
+    heroImageAlt: "Illustrative image of an Indian-style batter practising in cricket nets",
+    heroImageCaption: "Editorial cricket training illustration; it does not depict Tilak Varma.",
+    heroImageWidth: 383,
+    heroImageHeight: 383,
+    summary: "Tilak Varma wants to earn a place in India’s 2027 ODI World Cup squad and sees the January Zimbabwe series as an important opportunity.",
+    tableOfContents: [
+      { id: "the-world-cup-target-is-clear", label: "The World Cup target is clear" },
+      { id: "why-the-zimbabwe-series-matters", label: "Why the Zimbabwe series matters" },
+      { id: "more-than-a-middle-order-batting-option", label: "More than a middle-order batting option" },
+      { id: "a-selection-race-not-a-guaranteed-place", label: "A selection race, not a guaranteed place" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="the-world-cup-target-is-clear">The World Cup target is clear</h2>
+      <p>Tilak Varma has made his ambition clear: he wants to play in the 2027 ICC Men’s Cricket World Cup. The India batter said he is ready to give his best in every opportunity and hopes his performances will put him in contention.</p>
+      <p>His next chance arrives in the three-match ODI series against Zimbabwe, which begins on January 3. For a player who has not featured regularly in the 50-over side, the assignment carries real importance.</p>
+      <h2 id="why-the-zimbabwe-series-matters">Why the Zimbabwe series matters</h2>
+      <p>Tilak made his ODI debut in 2023 but has played only five matches in the format. His last appearance came in December 2025, so the upcoming series is an opportunity to re-establish himself in the one-day setup.</p>
+      <p>He has shown strong form in other formats and recently scored 260 runs at the Rising Stars Asia Cup, including two centuries. The challenge is to translate that confidence into senior international ODI cricket.</p>
+      <h2 id="more-than-a-middle-order-batting-option">More than a middle-order batting option</h2>
+      <p>Tilak has also spoken about improving his bowling and being ready to contribute whenever the team needs an additional option. That flexibility can be useful in a long tournament campaign, where team balance and match conditions often shape selection.</p>
+      <p>Still, the first requirement is runs. He will need to show that he can adapt to different stages of an ODI innings, build partnerships and accelerate without losing control.</p>
+      <h2 id="a-selection-race-not-a-guaranteed-place">A selection race, not a guaranteed place</h2>
+      <p>India’s World Cup squad will be shaped by form, fitness, team balance and competition for positions. Tilak’s recall gives him a route back into the conversation, but the work has to happen on the field.</p>
+      <p>The next few ODI opportunities could therefore be defining. His message is confident, but the most convincing argument will be a consistent run of performances.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Tilak Varma has publicly stated his ambition to play the 2027 ICC Men’s Cricket World Cup.</li>
+        <li>He has been selected for India’s ODI series against Zimbabwe beginning January 3, 2027.</li>
+        <li>The left-hander has played five ODIs so far, with his last appearance in December 2025.</li>
+        <li>He has also said he is working on his bowling and is ready to contribute when required.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ICC official interview, 26 December 2026: <a href="https://www.icc-cricket.com/tournaments/icc-cricket-world-cup-2027/news/tilak-varma-targets-icc-men-s-cricket-world-cup-2027-berth" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.icc-cricket.com</a></li>
+        <li>India Today report, 27 December 2026: <a href="https://www.indiatoday.in/amp/sports/cricket/story/tilak-varma-2027-odi-world-cup-zimbabwe-series-3069306-2026-12-27" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.indiatoday.in</a></li>
+        <li>Economic Times interview report Publishing and on-page SEO notes Keep the headline and SEO title aligned with the actual story. Add one or two relevant internal links to related sports coverage, use a descriptive image filename, and add Article structured data with the correct headline, author, image, datePublished and dateModified. Do not add unsupported statistics or keyword-stuff the text. Recheck live standings, schedules and team selections before publication.: <a href="https://economictimes.indiatimes.com/news/sports/cricket/100-i-want-to-play-the-world-cup-tilak-varma-targets-2027-odi-world-cup-spot-eyes-strong-show-in-zimbabwe-series/articleshow/137064897.cms" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">economictimes.indiatimes.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'gurnoor-brar-t20i-debut-india-sri-lanka-pune-2026',
+    title: "Gurnoor Brar Completes His India Debut Journey with First T20I Cap Against Sri Lanka",
+    shortTitle: "Gurnoor Brar Completes His India Debut Journey with...",
+    metaTitle: "Gurnoor Brar Makes T20I Debut for India Against Sri Lanka in Pune",
+    metaDescription: "Gurnoor Brar received his maiden T20I cap in India’s third match against Sri Lanka in Pune on December 27, completing his international debut across formats.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "27 December 2026",
+    isoDate: "2026-12-27T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-27-2.webp',
+    heroImageAlt: "Illustrative image of a young fast bowler receiving a cricket cap before an international match",
+    heroImageCaption: "Editorial illustration of a cap presentation; it is not a photograph of Gurnoor Brar’s actual debut ceremony.",
+    heroImageWidth: 383,
+    heroImageHeight: 382,
+    summary: "Gurnoor Brar received his maiden T20I cap in India’s third match against Sri Lanka in Pune on December 27, completing his international debut across formats.",
+    tableOfContents: [
+      { id: "a-new-chapter-for-the-punjab-pacer", label: "A new chapter for the Punjab pacer" },
+      { id: "a-change-to-the-attack-for-the-final-mat", label: "A change to the attack for the final match" },
+      { id: "what-the-debut-can-mean-for-his-progress", label: "What the debut can mean for his progress" },
+      { id: "a-useful-opportunity-in-a-busy-season", label: "A useful opportunity in a busy season" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-new-chapter-for-the-punjab-pacer">A new chapter for the Punjab pacer</h2>
+      <p>Gurnoor Brar added another milestone to his international career on December 27, receiving his maiden T20I cap for India in the third and final match against Sri Lanka in Pune.</p>
+      <p>The 26-year-old had already played for India in Tests and ODIs. The T20I opportunity completed his debut journey across all three international formats, a significant moment for a fast bowler still building his place in the national setup.</p>
+      <h2 id="a-change-to-the-attack-for-the-final-mat">A change to the attack for the final match</h2>
+      <p>India made two changes to the XI for the series finale. Brar came in for Prince Yadav, while Mohammed Siraj replaced Arshdeep Singh. India had already secured the series with a 2–0 lead, giving the team management room to assess options.</p>
+      <p>Brar’s selection gave him a chance to experience the demands of the shortest international format, where bowlers have to execute plans quickly and adjust to batters looking to attack from the first over.</p>
+      <h2 id="what-the-debut-can-mean-for-his-progress">What the debut can mean for his progress</h2>
+      <p>Playing all three formats requires different skills. Test cricket rewards patience and sustained pressure, ODIs demand control across phases, while T20s test a bowler’s ability to defend runs with limited margin for error.</p>
+      <p>For Brar, the next task is to turn the opportunity into a body of performances. A debut is a milestone, but regular selection will depend on fitness, consistency and how he fits into India’s plans.</p>
+      <h2 id="a-useful-opportunity-in-a-busy-season">A useful opportunity in a busy season</h2>
+      <p>India’s packed calendar makes depth in fast bowling especially important. Giving players opportunities in bilateral series helps the team assess combinations before bigger tournaments arrive.</p>
+      <p>Brar now has a T20I experience to add to his record. The focus will be on learning from the match, sharpening his variations and making the most of the next chance.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Gurnoor Brar made his T20I debut in the third India–Sri Lanka match in Pune on December 27.</li>
+        <li>He had already represented India in 15 ODIs and one Test, according to match-day reporting.</li>
+        <li>He replaced Prince Yadav in the playing XI, while Mohammed Siraj came in for Arshdeep Singh.</li>
+        <li>India entered the final match with an unassailable 2–0 series lead.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Times of India match-day report: <a href="https://timesofindia.indiatimes.com/sports/cricket/india-vs-sri-lanka/gurnoor-brar-makes-t20i-debut-as-india-opt-to-bat-against-sri-lanka-in-3rd-t20i/articleshow/137083246.cms" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">timesofindia.indiatimes.com</a></li>
+        <li>Rediff Cricket debut report: <a href="https://www.rediff.com/cricket/report/gurnoor-brar-india-t20i-debut-vs-sri-lanka-pune/20261227.htm" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.rediff.com</a></li>
+        <li>The Tribune match report Publishing and on-page SEO notes Keep the headline and SEO title aligned with the actual story. Add one or two relevant internal links to related sports coverage, use a descriptive image filename, and add Article structured data with the correct headline, author, image, datePublished and dateModified. Do not add unsupported statistics or keyword-stuff the text. Recheck live standings, schedules and team selections before publication.: <a href="https://www.tribuneindia.com/news/sports/3rd-t20i-india-wins-toss-opts-to-bat-first-against-sri-lanka-as-gurnoor-brar-makes-t20i-debut/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.tribuneindia.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'kyle-jamieson-100-test-wickets-25-matches',
     title: "Kyle Jamieson Reaches 100 Test Wickets in Just 25 Matches",
     shortTitle: "Kyle Jamieson Reaches 100 Test Wickets in Just 25...",
