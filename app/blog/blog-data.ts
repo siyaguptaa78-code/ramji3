@@ -22,6 +22,118 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'india-women-beat-south-africa-five-wickets-first-t20i-benoni-2026',
+    title: "India Women Start South Africa T20I Tour with a Five-Wicket Win at Benoni",
+    shortTitle: "India Women Start South Africa T20I Tour with a...",
+    metaTitle: "India Women Beat South Africa by 5 Wickets in First T20I at Benoni",
+    metaDescription: "India Women chased 158 to beat South Africa by five wickets in the first T20I at Benoni on December 26, taking a 1–0 lead in the three-match series.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "28 December 2026",
+    isoDate: "2026-12-28T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-28-1.webp',
+    heroImageAlt: "Women’s cricket batter driving the ball through the off side in a floodlit stadium",
+    heroImageCaption: "Generic AI-generated women’s cricket illustration; not a photograph from the Benoni match.",
+    heroImageWidth: 384,
+    heroImageHeight: 385,
+    summary: "India Women chased 158 to beat South Africa by five wickets in the first T20I at Benoni on December 26, taking a 1–0 lead in the three-match series.",
+    tableOfContents: [
+      { id: "india-recover-after-early-setbacks", label: "India recover after early setbacks" },
+      { id: "shafali-and-harmanpreet-build-the-respon", label: "Shafali and Harmanpreet build the response" },
+      { id: "south-africa-s-innings-had-a-recovery-ph", label: "South Africa’s innings had a recovery phase" },
+      { id: "the-series-is-still-open", label: "The series is still open" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="india-recover-after-early-setbacks">India recover after early setbacks</h2>
+      <p>India began the three-match T20I series in South Africa with a five-wicket victory at Benoni. Chasing 158, the visitors reached 159/5 in 17.3 overs and took an early lead in the series.</p>
+      <p>The chase was not entirely comfortable. India lost Smriti Mandhana and Jemimah Rodrigues early, but Shafali Verma and Harmanpreet Kaur settled the innings and brought the required rate under control.</p>
+      <h2 id="shafali-and-harmanpreet-build-the-respon">Shafali and Harmanpreet build the response</h2>
+      <p>Shafali finished unbeaten on 61 from 45 deliveries, while Harmanpreet contributed 34. Their partnership prevented the early wickets from turning into a bigger problem.</p>
+      <p>Richa Ghosh then provided the late push, helping India cross the line with 15 balls remaining.</p>
+      <h2 id="south-africa-s-innings-had-a-recovery-ph">South Africa’s innings had a recovery phase</h2>
+      <p>South Africa were put in to bat and lost early wickets, but Tazmin Brits and Annerie Dercksen helped rebuild the innings with a useful partnership. The hosts reached 157/9, giving their bowlers a target they could still defend with early breakthroughs.</p>
+      <p>India’s bowlers kept the scoring in check at key moments and prevented South Africa from pushing towards a much larger total.</p>
+      <h2 id="the-series-is-still-open">The series is still open</h2>
+      <p>The win gives India confidence, but one match does not decide a three-game series. The second T20I is scheduled for December 29 in Potchefstroom, followed by the third on December 30.</p>
+      <p>India will look to maintain its discipline, while South Africa will want a stronger start with the bat and early wickets in the powerplay.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>South Africa made 157/9 in 20 overs at Benoni on December 26.</li>
+        <li>India chased the target in 17.3 overs, finishing on 159/5 to win by five wickets.</li>
+        <li>Shafali Verma scored 61 not out from 45 balls and Harmanpreet Kaur made 34.</li>
+        <li>India took a 1–0 lead in the three-match T20I series.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>BCCI official match centre: <a href="https://www.bcci.tv/matches/006e07eb-84c8-40b1-a99f-4e369b48a07a/south-africa-women-vs-india-women/match-details" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.bcci.tv</a></li>
+        <li>ICC report and series schedule: <a href="https://www.icc-cricket.com/news/india-batter-creates-history-with-outstanding-2026-t20i-haul" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.icc-cricket.com</a></li>
+        <li>Wisden match analysis: <a href="https://www.wisden.com/series/south-africa-vs-india-w-2026/cricket-news/shafali-verma-achieves-historic-first-womens-t20is" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.wisden.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'shafali-verma-first-woman-1000-t20i-runs-calendar-year-2026',
+    title: "Shafali Verma Makes Women’s T20I History with 1,000 Runs in a Calendar Year",
+    shortTitle: "Shafali Verma Makes Women’s T20I History with 1,000...",
+    metaTitle: "Shafali Verma First Woman to Score 1,000 T20I Runs in a Year",
+    metaDescription: "Shafali Verma became the first woman to score 1,000 T20I runs in a calendar year, reaching 1,052 in 2026 after an unbeaten 61 against South Africa.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "28 December 2026",
+    isoDate: "2026-12-28T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-28-2.webp',
+    heroImageAlt: "Indian women’s batter playing a powerful shot during a cricket match",
+    heroImageCaption: "Generic AI-generated women’s cricket illustration; not a photograph of Shafali Verma.",
+    heroImageWidth: 385,
+    heroImageHeight: 384,
+    summary: "Shafali Verma became the first woman to score 1,000 T20I runs in a calendar year, reaching 1,052 in 2026 after an unbeaten 61 against South Africa.",
+    tableOfContents: [
+      { id: "a-record-built-across-a-full-year", label: "A record built across a full year" },
+      { id: "the-numbers-behind-the-achievement", label: "The numbers behind the achievement" },
+      { id: "a-match-winning-contribution-not-just-a-", label: "A match-winning contribution, not just a statistic" },
+      { id: "what-the-record-means-for-india", label: "What the record means for India" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-record-built-across-a-full-year">A record built across a full year</h2>
+      <p>Shafali Verma has added a landmark to women’s T20 cricket. The India opener became the first woman to score 1,000 runs in T20Is in a calendar year, reaching the milestone during the opening match against South Africa at Benoni on December 26.</p>
+      <p>She came into the chase needing only a handful of runs to cross the mark and finished unbeaten on 61 from 45 balls. Her innings helped India chase down 158 with five wickets in hand.</p>
+      <h2 id="the-numbers-behind-the-achievement">The numbers behind the achievement</h2>
+      <p>Shafali’s 2026 tally reached 1,052 runs from 28 innings, at an average of 42.08 and a strike rate of 164.63, according to the published statistical breakdown. The year included a century and ten half-centuries.</p>
+      <p>Her total moved well beyond the previous calendar-year record of 779 runs, set by UAE batter Esha Oza in 2025.</p>
+      <h2 id="a-match-winning-contribution-not-just-a-">A match-winning contribution, not just a statistic</h2>
+      <p>India’s chase did not begin smoothly. Smriti Mandhana and Jemimah Rodrigues fell early, leaving the visitors under pressure. Shafali steadied the innings with Harmanpreet Kaur, who scored 34, before Richa Ghosh helped finish the chase.</p>
+      <p>The unbeaten 61 mattered because it came in a successful run chase. Shafali adapted to the pitch, kept the scoreboard moving and stayed until the target was reached.</p>
+      <h2 id="what-the-record-means-for-india">What the record means for India</h2>
+      <p>India’s women’s team has relied on a number of consistent performers, and Shafali’s scoring rate gives the top order an attacking option. The challenge now is to keep that impact going through the rest of the South Africa series.</p>
+      <p>Records are memorable, but the best measure of her contribution will remain the matches India wins.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Shafali Verma became the first woman to score 1,000 T20I runs in a calendar year.</li>
+        <li>She reached the milestone during the first T20I against South Africa at Benoni on December 26.</li>
+        <li>Her unbeaten 61 from 45 balls helped India chase 158 and win by five wickets.</li>
+        <li>She finished the milestone match with 1,052 T20I runs in 2026.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ICC report on Shafali’s record: <a href="https://www.icc-cricket.com/news/india-batter-creates-history-with-outstanding-2026-t20i-haul" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.icc-cricket.com</a></li>
+        <li>Wisden statistical report: <a href="https://www.wisden.com/series/south-africa-vs-india-w-2026/cricket-news/shafali-verma-achieves-historic-first-womens-t20is" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.wisden.com</a></li>
+        <li>BCCI official match centre: <a href="https://www.bcci.tv/matches/006e07eb-84c8-40b1-a99f-4e369b48a07a/south-africa-women-vs-india-women/match-details" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.bcci.tv</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'tilak-varma-2027-odi-world-cup-zimbabwe-series',
     title: "Tilak Varma Has the 2027 World Cup in His Sights: Zimbabwe ODIs Become a Key Chance",
     shortTitle: "Tilak Varma Has the 2027 World Cup in His Sights:...",
