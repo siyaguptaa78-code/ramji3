@@ -22,6 +22,106 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'tom-blundell-111-new-zealand-australia-third-test-mcg',
+    title: "Tom Blundell’s MCG Century Puts New Zealand in Control Against Australia",
+    shortTitle: "Tom Blundell’s MCG Century Puts New Zealand in...",
+    metaTitle: "Tom Blundell Scores 111 as New Zealand Take Control at MCG",
+    metaDescription: "Tom Blundell’s unbeaten 111 lifted New Zealand to 346/7 and a 118-run lead over Australia on day three of the Melbourne Boxing Day Test.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "29 December 2026",
+    isoDate: "2026-12-29T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-29-1.webp',
+    heroImageAlt: "Editorial illustration of a Test batter playing a shot at a historic cricket ground",
+    heroImageCaption: "AI-generated editorial illustration; it does not show Tom Blundell or the actual Melbourne Test.",
+    heroImageWidth: 393,
+    heroImageHeight: 395,
+    summary: "Tom Blundell’s unbeaten 111 lifted New Zealand to 346/7 and a 118-run lead over Australia on day three of the Melbourne Boxing Day Test.",
+    tableOfContents: [
+      { id: "a-century-that-changed-the-test", label: "A century that changed the Test" },
+      { id: "a-key-partnership-steadied-the-innings", label: "A key partnership steadied the innings" },
+      { id: "a-milestone-for-the-new-zealand-batter", label: "A milestone for the New Zealand batter" },
+      { id: "the-match-was-still-alive", label: "The match was still alive" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-century-that-changed-the-test">A century that changed the Test</h2>
+      <p>Tom Blundell produced a crucial unbeaten 111 to put New Zealand in a strong position in the third Test against Australia at the Melbourne Cricket Ground. At the close of day three, New Zealand were 346/7, leading Australia’s first-innings 228 by 118 runs.</p>
+      <h2 id="a-key-partnership-steadied-the-innings">A key partnership steadied the innings</h2>
+      <p>New Zealand had lost wickets at important moments before Blundell and Daryl Mitchell came together. Their 126-run stand for the sixth wicket shifted the momentum. Mitchell made 64, while Blundell stayed at the crease and carried the innings into the final session.</p>
+      <h2 id="a-milestone-for-the-new-zealand-batter">A milestone for the New Zealand batter</h2>
+      <p>The century was Blundell’s eighth in Test cricket and his third on Australian soil, a significant achievement for a visiting batter. He also had to make the most of opportunities after being dropped during his innings.</p>
+      <h2 id="the-match-was-still-alive">The match was still alive</h2>
+      <p>Although New Zealand had taken control, the Test was not over. Australia still had time to respond, and the result depended on how quickly New Zealand could finish the innings and how well the home side handled the chase or fourth-innings pressure.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>Blundell made 111 not out as New Zealand reached 346/7 at stumps on day three.</li>
+        <li>He shared a 126-run sixth-wicket stand with Daryl Mitchell, who scored 64.</li>
+        <li>New Zealand led the four-Test series 1–0 and held a 118-run lead in the Melbourne Test at that stage.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Cricket Australia – day-three match report: <a href="https://www.cricket.com.au/news/4628603/match-report-australia-v-new-zealand-day-three-mcg-boxing-day-test-stats-highlights-latest-news-tom-blundell-century-towell" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.cricket.com.au</a></li>
+        <li>Reuters – match report: <a href="https://www.reuters.com/sports/cricket/new-zealand-bowled-out-374-lead-australia-by-146-third-test-2026-12-29/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
+    slug: 'aiden-markram-icc-fine-centurion-test-2026',
+    title: "Aiden Markram Fined by ICC After Bat-Throwing Incident in Centurion Test",
+    shortTitle: "Aiden Markram Fined by ICC After Bat-Throwing...",
+    metaTitle: "Aiden Markram Fined 20% by ICC for Centurion Test Incident",
+    metaDescription: "The ICC fined Aiden Markram 20 per cent of his match fee and gave him one demerit point after a bat-throwing incident during the South Africa vs England Test.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "29 December 2026",
+    isoDate: "2026-12-29T09:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2026-12-29-2.webp',
+    heroImageAlt: "Editorial illustration of a South African cricket batter standing beside his bat on a cricket ground",
+    heroImageCaption: "AI-generated editorial illustration; it does not depict Aiden Markram or the actual incident.",
+    heroImageWidth: 392,
+    heroImageHeight: 395,
+    summary: "The ICC fined Aiden Markram 20 per cent of his match fee and gave him one demerit point after a bat- throwing incident during the South Africa vs England Test.",
+    tableOfContents: [
+      { id: "icc-confirms-the-disciplinary-action", label: "ICC confirms the disciplinary action" },
+      { id: "what-happened", label: "What happened" },
+      { id: "the-rule-behind-the-sanction", label: "The rule behind the sanction" },
+      { id: "a-reminder-about-player-conduct", label: "A reminder about player conduct" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="icc-confirms-the-disciplinary-action">ICC confirms the disciplinary action</h2>
+      <p>The International Cricket Council announced on 29 December that South Africa opener Aiden Markram had been fined 20 per cent of his match fee for a Level 1 breach during the second Test against England in Centurion.</p>
+      <h2 id="what-happened">What happened</h2>
+      <p>After being dismissed in South Africa’s second innings, Markram flung his bat in frustration as he reached the dressing-room area. The bat travelled into the spectators’ gallery and struck a fan. Markram later apologised and accepted responsibility.</p>
+      <h2 id="the-rule-behind-the-sanction">The rule behind the sanction</h2>
+      <p>The ICC said the offence fell under Article 2.2, which covers abuse of cricket equipment, clothing, ground equipment or fixtures during an international match. One demerit point was added to Markram’s disciplinary record. It was his first offence in the relevant 24-month period.</p>
+      <h2 id="a-reminder-about-player-conduct">A reminder about player conduct</h2>
+      <p>International cricket is played under strict conduct rules, and frustration cannot excuse behaviour that may put spectators or others at risk. The sanction also shows why players are expected to maintain control even in difficult moments.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>The ICC fined Markram 20 per cent of his match fee for a Level 1 breach.</li>
+        <li>He also received one demerit point under Article 2.2 of the Code of Conduct.</li>
+        <li>Markram admitted the offence and accepted the sanction, so no formal hearing was required.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>ICC – official disciplinary release: <a href="https://www.icc-cricket.com/media-releases/markram-fined-for-breaching-icc-code-of-conduct" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.icc-cricket.com</a></li>
+        <li>Reuters – report on the sanction: <a href="https://www.reuters.com/sports/cricket/south-africas-markram-fined-by-icc-throwing-bat-2026-12-29/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.reuters.com</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'india-women-beat-south-africa-five-wickets-first-t20i-benoni-2026',
     title: "India Women Start South Africa T20I Tour with a Five-Wicket Win at Benoni",
     shortTitle: "India Women Start South Africa T20I Tour with a...",
