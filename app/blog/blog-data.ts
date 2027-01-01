@@ -22,6 +22,57 @@ export interface BlogPost {
 
 export const RAMJI3_BLOG_POSTS: BlogPost[] = [
   {
+    slug: 'national-anti-doping-amendment-act-2026-presidential-assent',
+    title: "President Murmu Gives Assent to National Anti-Doping Amendment Bill, 2026",
+    shortTitle: "President Murmu Gives Assent to National Anti-Doping...",
+    metaTitle: "National Anti-Doping Amendment Act 2026 Gets Presidential Assent",
+    metaDescription: "President Droupadi Murmu has approved the National Anti-Doping Amendment Bill 2026, introducing criminal penalties for those who enable doping in sport.",
+    category: "Sports News",
+    readTime: '3 Min Read',
+    publishedDate: "1 January 2027",
+    isoDate: "2027-01-01T14:00:00+05:30",
+    author: "RAMJI247 Live Sports Desk",
+    heroImage: '/images/blog/ramji247cricket-live-2027-01-01-1.webp',
+    heroImageAlt: "Sports science laboratory professional examining a sample vial as part of anti-doping testing",
+    heroImageCaption: "AI-generated editorial illustration of a sports science laboratory; it does not depict an actual anti-doping test or named athlete.",
+    heroImageWidth: 352,
+    heroImageHeight: 441,
+    summary: "President Droupadi Murmu has approved the National Anti-Doping Amendment Bill 2026, introducing criminal penalties for those who enable doping in sport.",
+    tableOfContents: [
+      { id: "a-significant-change-for-indian-sport", label: "A significant change for Indian sport" },
+      { id: "the-focus-is-on-those-enabling-doping", label: "The focus is on those enabling doping" },
+      { id: "stronger-safeguards-and-penalties", label: "Stronger safeguards and penalties" },
+      { id: "why-this-matters-to-athletes", label: "Why this matters to athletes" },
+      { id: "key-takeaways", label: "Key Takeaways" },
+      { id: "sources", label: "Sources" }
+    ],
+    faqs: [],
+    contentHtml: `
+      <h2 id="a-significant-change-for-indian-sport">A significant change for Indian sport</h2>
+      <p>President Droupadi Murmu has given assent to the National Anti-Doping (Amendment) Bill, 2026, strengthening India’s legal framework against doping. The Bill had been passed by Parliament in late December and became law after receiving presidential assent.</p>
+      <h2 id="the-focus-is-on-those-enabling-doping">The focus is on those enabling doping</h2>
+      <p>The amendment introduces criminal provisions for people involved in trafficking, selling, administering, advertising or commercially promoting prohibited substances in sport. It aims to target suppliers and other enablers rather than criminalise athletes for self-administration.</p>
+      <h2 id="stronger-safeguards-and-penalties">Stronger safeguards and penalties</h2>
+      <p>The law provides for tougher punishment in cases involving athletes under 18 and organised doping activity. It also includes provisions for voluntary reporting of information, with safeguards for the identity of people who come forward.</p>
+      <h2 id="why-this-matters-to-athletes">Why this matters to athletes</h2>
+      <p>A stronger framework can help protect clean competitors and improve confidence in Indian sporting results.</p>
+      <p>Effective implementation will depend on clear procedures, awareness among athletes and support staff, and fair investigation of suspected violations.</p>
+      <h2 id="key-takeaways">Key Takeaways</h2>
+      <ul>
+        <li>President Droupadi Murmu gave assent to the National Anti-Doping (Amendment) Bill, 2026 on 1 January 2027.</li>
+        <li>The law introduces criminal penalties for people who traffic, sell, administer or promote prohibited substances in sport.</li>
+        <li>Athletes are not criminalised for self-administration under the amendment and remain subject to sporting sanctions.</li>
+      </ul>
+
+      <h2 id="sources">Sources</h2>
+      <ul>
+        <li>Akashvani – President gives assent to the amendment: <a href="https://newsonair.gov.in/president-murmu-gives-assent-to-national-anti-doping-amendment-bill-2026-aiming-to-reinforce-clean-transparent-sports/" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">newsonair.gov.in</a></li>
+        <li>PIB – Parliament passes the Bill and explains its provisions: <a href="https://www.pib.gov.in/PressReleasePage.aspx?PRID=2356667&amp;lang=1&amp;reg=3" target="_blank" rel="noopener noreferrer" class="text-emerald-400 hover:underline">www.pib.gov.in</a></li>
+      </ul>
+      <p class="text-xs text-neutral-400 italic mt-6 pt-4 border-t border-white/10">This article is an independent informational sports summary verified against the cited reporting. Please check official tournament boards for any subsequent schedule or squad updates.</p>
+    `
+  },
+  {
     slug: 'tom-blundell-111-new-zealand-australia-third-test-mcg',
     title: "Tom Blundell’s MCG Century Puts New Zealand in Control Against Australia",
     shortTitle: "Tom Blundell’s MCG Century Puts New Zealand in...",
